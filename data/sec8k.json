@@ -1,20 +1,20 @@
 [
   {
-    "company": "Dianthus Therapeutics, Inc. /DE/",
-    "stockticker": "DNTH",
+    "company": "TREELINE BIOSCIENCES, INC.",
+    "stockticker": "LAB",
     "form": "8-K",
-    "file_date": "2026-12-09",
-    "cik": "0001690585",
-    "adsh": "0001690585-26-000051",
-    "link": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000051/0001690585-26-000051-index.htm",
-    "display_name": "Dianthus Therapeutics, Inc. /DE/  (DNTH)  (CIK 0001690585)",
+    "file_date": "2026-12-10",
+    "cik": "0001162194",
+    "adsh": "0001193125-26-493365",
+    "link": "https://www.sec.gov/Archives/edgar/data/0001162194/000119312526493365/0001193125-26-493365-index.htm",
+    "display_name": "TREELINE BIOSCIENCES, INC.  (LAB)  (CIK 0001162194)",
     "item105": false,
     "item801": true,
-    "domain": "dianthustx.com",
-    "domain_source": "filing",
+    "domain": "treeline.bio",
+    "domain_source": "clearbit",
     "matched_terms": [
-      "cyber attack"
+      "ransomware"
     ],
-    "score": 1
+    "score": 2
   }
 ]
