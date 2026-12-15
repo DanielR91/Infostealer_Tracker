@@ -1,20 +1,20 @@
 [
   {
-    "company": "RadNet, Inc.",
-    "stockticker": "RDNT",
+    "company": "TERAWULF INC.",
+    "stockticker": "WULF",
     "form": "8-K",
-    "file_date": "2026-12-11",
-    "cik": "0000790526",
-    "adsh": "0001683168-26-009451",
-    "link": "https://www.sec.gov/Archives/edgar/data/0000790526/000168316826009451/0001683168-26-009451-index.htm",
-    "display_name": "RadNet, Inc.  (RDNT)  (CIK 0000790526)",
+    "file_date": "2026-12-14",
+    "cik": "0001083301",
+    "adsh": "0001628280-26-078720",
+    "link": "https://www.sec.gov/Archives/edgar/data/0001083301/000162828026078720/0001628280-26-078720-index.htm",
+    "display_name": "TERAWULF INC.  (WULF)  (CIK 0001083301)",
     "item105": false,
     "item801": true,
-    "domain": "radnet.com",
-    "domain_source": "filing",
+    "domain": "terawulf.com",
+    "domain_source": "clearbit",
     "matched_terms": [
-      "cybersecurity incident"
+      "ransomware"
     ],
-    "score": 1
+    "score": 2
   }
 ]
