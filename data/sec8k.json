@@ -1,17 +1,17 @@
 [
   {
-    "company": "TERAWULF INC.",
-    "stockticker": "WULF",
+    "company": "THOR INDUSTRIES INC",
+    "stockticker": "THO",
     "form": "8-K",
-    "file_date": "2026-12-14",
-    "cik": "0001083301",
-    "adsh": "0001628280-26-078720",
-    "link": "https://www.sec.gov/Archives/edgar/data/0001083301/000162828026078720/0001628280-26-078720-index.htm",
-    "display_name": "TERAWULF INC.  (WULF)  (CIK 0001083301)",
+    "file_date": "2026-12-15",
+    "cik": "0000730263",
+    "adsh": "0000730263-26-000040",
+    "link": "https://www.sec.gov/Archives/edgar/data/0000730263/000073026326000040/0000730263-26-000040-index.htm",
+    "display_name": "THOR INDUSTRIES INC  (THO)  (CIK 0000730263)",
     "item105": false,
     "item801": true,
-    "domain": "terawulf.com",
-    "domain_source": "clearbit",
+    "domain": "thorindustries.com",
+    "domain_source": "filing",
     "matched_terms": [
       "ransomware"
     ],
