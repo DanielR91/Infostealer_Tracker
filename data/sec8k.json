@@ -1,16 +1,16 @@
 [
   {
-    "company": "THOR INDUSTRIES INC",
-    "stockticker": "THO",
+    "company": "Trinzic, Inc.",
+    "stockticker": "TZIC",
     "form": "8-K",
-    "file_date": "2026-12-15",
-    "cik": "0000730263",
-    "adsh": "0000730263-26-000040",
-    "link": "https://www.sec.gov/Archives/edgar/data/0000730263/000073026326000040/0000730263-26-000040-index.htm",
-    "display_name": "THOR INDUSTRIES INC  (THO)  (CIK 0000730263)",
+    "file_date": "2026-12-16",
+    "cik": "0002101664",
+    "adsh": "0001140361-26-048341",
+    "link": "https://www.sec.gov/Archives/edgar/data/0002101664/000114036126048341/0001140361-26-048341-index.htm",
+    "display_name": "Trinzic, Inc.  (TZIC)  (CIK 0002101664)",
     "item105": false,
     "item801": true,
-    "domain": "thorindustries.com",
+    "domain": "trinzic.com",
     "domain_source": "filing",
     "matched_terms": [
       "ransomware"
