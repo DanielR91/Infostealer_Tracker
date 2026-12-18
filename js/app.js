@@ -187,12 +187,19 @@ function showErrorUI(message) {
 // Populates metrics values
 function populateKPIs() {
   if (!dataState.summary) return;
-  const totals = dataState.summary.totals;
+  const totals = dataState.summary.totals || {};
   
   el.kpiDomains.innerText = (totals.domains_tracked || 0).toLocaleString();
   el.kpiEmployees.innerText = (totals.employees_exposed || 0).toLocaleString();
   el.kpiUsers.innerText = (totals.users_exposed || 0).toLocaleString();
   el.kpiFamilies.innerText = (totals.stealer_families_count || 0).toLocaleString();
+
+  // Update header sync badge with last_update date
+  const badgeText = document.querySelector('.api-status-badge span');
+  if (badgeText && dataState.summary.last_update) {
+    const syncDate = dataState.summary.last_update.substring(0, 10);
+    badgeText.innerText = dataState.victims.length > 0 ? `Synced ${syncDate}` : 'Sync Pending';
+  }
 }
 
 // Build dropdown selections
@@ -519,29 +526,101 @@ function renderSECFeed() {
     const card = document.createElement('div');
     card.className = 'sec-card';
     
-    const badgeClass = f.item_type && f.item_type.includes('1.05') ? 'item105' : 'item801';
+    const companyName = f.company || f.company_name || 'Unknown Company';
+    const ticker = f.stockticker || f.ticker || '—';
+    const filingDate = f.file_date || f.filing_date || '—';
+    const filingUrl = f.link || f.url || '#';
+
+    let itemLabel = f.item_type || '';
+    if (!itemLabel) {
+      const items = [];
+      if (f.item105) items.push('Item 1.05');
+      if (f.item801) items.push('Item 8.01');
+      itemLabel = items.length > 0 ? items.join(' & ') : 'Form 8-K';
+    }
+    const isItem105 = f.item105 || (itemLabel && itemLabel.includes('1.05'));
+    const badgeClass = isItem105 ? 'item105' : 'item801';
+
+    let descriptionText = f.description;
+    if (!descriptionText) {
+      const metaParts = [];
+      if (f.domain) metaParts.push(`Domain: ${f.domain}`);
+      if (Array.isArray(f.matched_terms) && f.matched_terms.length > 0) {
+        metaParts.push(`Matched indicators: ${f.matched_terms.join(', ')}`);
+      }
+      descriptionText = metaParts.length > 0
+        ? metaParts.join(' • ')
+        : 'Details regarding the cybersecurity event can be reviewed via the SEC EDGAR filing link below.';
+    }
     
     card.innerHTML = `
       <div class="sec-card-header">
         <div class="sec-card-title">
-          <h3>${f.company_name}</h3>
-          <span class="badge sec-badge ${badgeClass}">${f.item_type || 'Disclosure'}</span>
+          <h3>${companyName}</h3>
+          <span class="badge sec-badge ${badgeClass}">${itemLabel}</span>
         </div>
         <div class="sec-meta">
           <span>CIK: ${f.cik || '—'}</span>
-          <span>Ticker: ${f.ticker || '—'}</span>
-          <span>Filed: ${f.filing_date || '—'}</span>
+          <span>Ticker: ${ticker}</span>
+          <span>Filed: ${filingDate}</span>
         </div>
       </div>
       <div class="sec-description">
-        ${f.description || 'Details regarding the cybersecurity event can be reviewed via EDGAR documentation link below.'}
+        ${descriptionText}
       </div>
-      <a href="${f.url}" target="_blank" class="btn-sec-link">
+      <a href="${filingUrl}" target="_blank" rel="noopener noreferrer" class="btn-sec-link">
         <i class="fa-solid fa-square-arrow-up-right"></i> View Official SEC EDGAR Filing
       </a>
     `;
     el.secContainer.appendChild(card);
   });
+}
+
+// Helpers to normalize Ransomware.live group profile fields
+function getPrimaryOnionUrl(locations) {
+  if (!Array.isArray(locations) || locations.length === 0) return '';
+  const loc = locations[0];
+  if (typeof loc === 'string') return loc;
+  return loc.slug || loc.url || loc.fqdn || '';
+}
+
+function formatTtpTags(ttps) {
+  if (!Array.isArray(ttps) || ttps.length === 0) return [];
+  const tags = [];
+  ttps.forEach(item => {
+    if (typeof item === 'string') {
+      tags.push(item);
+    } else if (item && typeof item === 'object') {
+      if (Array.isArray(item.techniques) && item.techniques.length > 0) {
+        item.techniques.forEach(tech => {
+          const id = tech.technique_id || '';
+          const name = tech.technique_name || '';
+          const label = id && name ? `${id}: ${name}` : (id || name);
+          if (label) tags.push(label);
+        });
+      } else if (item.tactic_name || item.tactic_id) {
+        tags.push(item.tactic_name || item.tactic_id);
+      }
+    }
+  });
+  return tags;
+}
+
+function formatToolTags(tools) {
+  if (!tools) return [];
+  if (Array.isArray(tools)) {
+    return tools.map(t => (typeof t === 'string' ? t : (t?.name || ''))).filter(Boolean);
+  }
+  if (typeof tools === 'object') {
+    const tags = [];
+    Object.values(tools).forEach(list => {
+      if (Array.isArray(list)) {
+        list.forEach(t => { if (t) tags.push(String(t)); });
+      }
+    });
+    return tags;
+  }
+  return [];
 }
 
 // Render Group Intel correlation bars
@@ -759,6 +838,9 @@ function openVictimDrawer(victimId) {
   `;
   
   if (groupProfile) {
+    const onionUrl = getPrimaryOnionUrl(groupProfile.locations);
+    const ttpTags = formatTtpTags(groupProfile.ttps);
+    const cveTags = Array.isArray(groupProfile.vulnerabilities) ? groupProfile.vulnerabilities : [];
     contentHtml += `
       <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 1rem;">
         ${groupProfile.description || 'No descriptive profile available for this group.'}
@@ -773,28 +855,28 @@ function openVictimDrawer(victimId) {
           <span class="drawer-metadata-label">Last Seen Active</span>
           <span class="drawer-metadata-val">${groupProfile.lastseen ? groupProfile.lastseen.substring(0, 10) : 'Active'}</span>
         </div>
-        ${groupProfile.locations && groupProfile.locations.length > 0 ? `
+        ${onionUrl ? `
           <div class="drawer-metadata-row">
             <span class="drawer-metadata-label">Onion Address</span>
-            <span class="drawer-metadata-val mono" style="font-size: 0.72rem; word-break: break-all;">${groupProfile.locations[0].url}</span>
+            <span class="drawer-metadata-val mono" style="font-size: 0.72rem; word-break: break-all;">${onionUrl}</span>
           </div>
         ` : ''}
       </div>
       
-      ${groupProfile.ttps && groupProfile.ttps.length > 0 ? `
+      ${ttpTags.length > 0 ? `
         <div style="margin-bottom: 1rem;">
           <h4 style="font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem;">Exploitation TTPs</h4>
           <div class="drawer-list-tags">
-            ${groupProfile.ttps.map(t => `<span class="drawer-tag">${t}</span>`).join('')}
+            ${ttpTags.slice(0, 12).map(t => `<span class="drawer-tag">${t}</span>`).join('')}
           </div>
         </div>
       ` : ''}
       
-      ${groupProfile.vulnerabilities && groupProfile.vulnerabilities.length > 0 ? `
+      ${cveTags.length > 0 ? `
         <div style="margin-bottom: 1rem;">
           <h4 style="font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem;">Associated CVEs</h4>
           <div class="drawer-list-tags">
-            ${groupProfile.vulnerabilities.map(cve => `<span class="drawer-tag" style="border-color: rgba(239, 68, 68, 0.2); color: var(--color-red);">${cve}</span>`).join('')}
+            ${cveTags.map(cve => `<span class="drawer-tag" style="border-color: rgba(239, 68, 68, 0.2); color: var(--color-red);">${cve}</span>`).join('')}
           </div>
         </div>
       ` : ''}
@@ -870,6 +952,10 @@ function openGroupDrawer(groupName) {
   `;
   
   if (groupProfile) {
+    const onionUrl = getPrimaryOnionUrl(groupProfile.locations);
+    const ttpTags = formatTtpTags(groupProfile.ttps);
+    const cveTags = Array.isArray(groupProfile.vulnerabilities) ? groupProfile.vulnerabilities : [];
+    const toolTags = formatToolTags(groupProfile.tools);
     contentHtml += `
       <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.25rem;">
         ${groupProfile.description || 'No descriptive profile available for this group.'}
@@ -888,37 +974,37 @@ function openGroupDrawer(groupName) {
           <span class="drawer-metadata-label">Total Correlated Victims</span>
           <span class="drawer-metadata-val" style="font-weight: 700;">${groupProfile.victims || 0} victims</span>
         </div>
-        ${groupProfile.locations && groupProfile.locations.length > 0 ? `
+        ${onionUrl ? `
           <div class="drawer-metadata-row">
             <span class="drawer-metadata-label">Primary Onion URL</span>
-            <span class="drawer-metadata-val mono" style="font-size: 0.72rem; word-break: break-all;">${groupProfile.locations[0].url}</span>
+            <span class="drawer-metadata-val mono" style="font-size: 0.72rem; word-break: break-all;">${onionUrl}</span>
           </div>
         ` : ''}
       </div>
       
-      ${groupProfile.ttps && groupProfile.ttps.length > 0 ? `
+      ${ttpTags.length > 0 ? `
         <div style="margin-bottom: 1.5rem;">
           <h4 style="font-size: 0.80rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.25rem;">Attack Vectors & TTPs</h4>
           <div class="drawer-list-tags">
-            ${groupProfile.ttps.map(t => `<span class="drawer-tag">${t}</span>`).join('')}
+            ${ttpTags.slice(0, 20).map(t => `<span class="drawer-tag">${t}</span>`).join('')}
           </div>
         </div>
       ` : ''}
       
-      ${groupProfile.vulnerabilities && groupProfile.vulnerabilities.length > 0 ? `
+      ${cveTags.length > 0 ? `
         <div style="margin-bottom: 1.5rem;">
           <h4 style="font-size: 0.80rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.25rem;">Associated CVE Exploits</h4>
           <div class="drawer-list-tags">
-            ${groupProfile.vulnerabilities.map(cve => `<span class="drawer-tag" style="border-color: rgba(239, 68, 68, 0.2); color: var(--color-red);">${cve}</span>`).join('')}
+            ${cveTags.map(cve => `<span class="drawer-tag" style="border-color: rgba(239, 68, 68, 0.2); color: var(--color-red);">${cve}</span>`).join('')}
           </div>
         </div>
       ` : ''}
       
-      ${groupProfile.tools && groupProfile.tools.length > 0 ? `
+      ${toolTags.length > 0 ? `
         <div style="margin-bottom: 1.5rem;">
           <h4 style="font-size: 0.80rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.25rem;">Tools & Software Used</h4>
           <div class="drawer-list-tags">
-            ${groupProfile.tools.map(tool => `<span class="drawer-tag">${tool}</span>`).join('')}
+            ${toolTags.map(tool => `<span class="drawer-tag">${tool}</span>`).join('')}
           </div>
         </div>
       ` : ''}
