@@ -1,9 +1,9 @@
 {
   "totals": {
-    "domains_tracked": 4535,
+    "domains_tracked": 4536,
     "employees_exposed": 296698,
     "users_exposed": 35012099,
-    "thirdparties_exposed": 197571,
+    "thirdparties_exposed": 197572,
     "stealer_families_count": 21
   },
   "families": [
@@ -167,7 +167,7 @@
     },
     {
       "month": "2026-07",
-      "count": 275
+      "count": 276
     },
     {
       "month": "2026-08",
@@ -229,7 +229,7 @@
     },
     {
       "name": "Healthcare",
-      "count": 13747
+      "count": 13748
     },
     {
       "name": "Manufacturing",
@@ -338,11 +338,11 @@
       "count": 46
     },
     {
-      "name": "SG",
-      "count": 44
+      "name": "CH",
+      "count": 45
     },
     {
-      "name": "CH",
+      "name": "SG",
       "count": 44
     },
     {
@@ -1288,16 +1288,16 @@
       "stealer_victims": 116
     },
     {
-      "name": "PH",
-      "percent": 30.0,
-      "total_victims": 90,
-      "stealer_victims": 27
-    },
-    {
       "name": "GH",
       "percent": 30.0,
       "total_victims": 10,
       "stealer_victims": 3
+    },
+    {
+      "name": "PH",
+      "percent": 29.67032967032967,
+      "total_victims": 91,
+      "stealer_victims": 27
     },
     {
       "name": "FI",
@@ -1438,16 +1438,16 @@
       "stealer_victims": 2
     },
     {
+      "name": "CH",
+      "percent": 22.167487684729064,
+      "total_victims": 203,
+      "stealer_victims": 45
+    },
+    {
       "name": "HU",
       "percent": 21.73913043478261,
       "total_victims": 23,
       "stealer_victims": 5
-    },
-    {
-      "name": "CH",
-      "percent": 21.67487684729064,
-      "total_victims": 203,
-      "stealer_victims": 44
     },
     {
       "name": "AU",
@@ -1571,8 +1571,8 @@
     },
     {
       "name": "Unknown",
-      "percent": 8.249027237354085,
-      "total_victims": 1285,
+      "percent": 8.242612752721618,
+      "total_victims": 1286,
       "stealer_victims": 106
     },
     {
@@ -1908,12 +1908,6 @@
       "stealer_victims": 86
     },
     {
-      "group": "Handsome Boy Hacking Club",
-      "percent": 44.44444444444444,
-      "total_victims": 9,
-      "stealer_victims": 4
-    },
-    {
       "group": "arcusmedia",
       "percent": 43.333333333333336,
       "total_victims": 60,
@@ -1975,6 +1969,12 @@
     },
     {
       "group": "UmBra",
+      "percent": 40.0,
+      "total_victims": 10,
+      "stealer_victims": 4
+    },
+    {
+      "group": "Handsome Boy Hacking Club",
       "percent": 40.0,
       "total_victims": 10,
       "stealer_victims": 4
@@ -2274,6 +2274,12 @@
       "stealer_victims": 5
     },
     {
+      "group": "medusalocker",
+      "percent": 25.925925925925924,
+      "total_victims": 108,
+      "stealer_victims": 28
+    },
+    {
       "group": "gunra",
       "percent": 25.925925925925924,
       "total_victims": 54,
@@ -2290,12 +2296,6 @@
       "percent": 25.0,
       "total_victims": 56,
       "stealer_victims": 14
-    },
-    {
-      "group": "medusalocker",
-      "percent": 25.0,
-      "total_victims": 108,
-      "stealer_victims": 27
     },
     {
       "group": "linkc",
@@ -2508,12 +2508,6 @@
       "stealer_victims": 9
     },
     {
-      "group": "Tempest",
-      "percent": 18.181818181818183,
-      "total_victims": 11,
-      "stealer_victims": 2
-    },
-    {
       "group": "dragonforce",
       "percent": 17.90235081374322,
       "total_victims": 553,
@@ -2548,6 +2542,12 @@
       "percent": 16.666666666666664,
       "total_victims": 42,
       "stealer_victims": 7
+    },
+    {
+      "group": "Tempest",
+      "percent": 16.666666666666664,
+      "total_victims": 12,
+      "stealer_victims": 2
     },
     {
       "group": "iah6477",
@@ -2946,5 +2946,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-18T21:45:58.271467Z"
+  "last_update": "2026-12-19T01:06:07.294735Z"
 }
