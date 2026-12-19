@@ -36,6 +36,24 @@
     "score": 2
   },
   {
+    "company": "McKinley Acquisition Corp",
+    "stockticker": "MKLY, MKLYR, MKLYU",
+    "form": "8-K",
+    "file_date": "2026-12-17",
+    "cik": "0002067592",
+    "adsh": "0001213900-26-130284",
+    "link": "https://www.sec.gov/Archives/edgar/data/0002067592/000121390026130284/0001213900-26-130284-index.htm",
+    "display_name": "McKinley Acquisition Corp  (MKLY, MKLYR, MKLYU)  (CIK 0002067592)",
+    "item105": false,
+    "item801": true,
+    "domain": "mckinleyspac.com",
+    "domain_source": "filing",
+    "matched_terms": [
+      "cyber attack"
+    ],
+    "score": 1
+  },
+  {
     "company": "Trinzic, Inc.",
     "stockticker": "TZIC",
     "form": "8-K",

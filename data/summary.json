@@ -1294,12 +1294,6 @@
       "stealer_victims": 3
     },
     {
-      "name": "PH",
-      "percent": 29.67032967032967,
-      "total_victims": 91,
-      "stealer_victims": 27
-    },
-    {
       "name": "FI",
       "percent": 29.545454545454547,
       "total_victims": 44,
@@ -1310,6 +1304,12 @@
       "percent": 29.411764705882355,
       "total_victims": 17,
       "stealer_victims": 5
+    },
+    {
+      "name": "PH",
+      "percent": 29.347826086956523,
+      "total_victims": 92,
+      "stealer_victims": 27
     },
     {
       "name": "GR",
@@ -1451,8 +1451,8 @@
     },
     {
       "name": "AU",
-      "percent": 21.003134796238246,
-      "total_victims": 319,
+      "percent": 20.9375,
+      "total_victims": 320,
       "stealer_victims": 67
     },
     {
@@ -1493,8 +1493,8 @@
     },
     {
       "name": "US",
-      "percent": 19.38973984925845,
-      "total_victims": 8226,
+      "percent": 19.387383007171508,
+      "total_victims": 8227,
       "stealer_victims": 1595
     },
     {
@@ -1674,12 +1674,6 @@
       "stealer_victims": 21
     },
     {
-      "group": "TheCabal",
-      "percent": 80.0,
-      "total_victims": 5,
-      "stealer_victims": 4
-    },
-    {
       "group": "apt73",
       "percent": 79.56989247311827,
       "total_victims": 93,
@@ -1738,6 +1732,12 @@
       "percent": 66.66666666666666,
       "total_victims": 3,
       "stealer_victims": 2
+    },
+    {
+      "group": "TheCabal",
+      "percent": 66.66666666666666,
+      "total_victims": 6,
+      "stealer_victims": 4
     },
     {
       "group": "Memory Hole",
@@ -2016,12 +2016,6 @@
       "stealer_victims": 3
     },
     {
-      "group": "EndZone",
-      "percent": 37.5,
-      "total_victims": 16,
-      "stealer_victims": 6
-    },
-    {
       "group": "threeam",
       "percent": 37.254901960784316,
       "total_victims": 51,
@@ -2164,6 +2158,12 @@
       "percent": 33.33333333333333,
       "total_victims": 3,
       "stealer_victims": 1
+    },
+    {
+      "group": "EndZone",
+      "percent": 33.33333333333333,
+      "total_victims": 18,
+      "stealer_victims": 6
     },
     {
       "group": "Puppeteer",
@@ -2946,5 +2946,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-19T01:06:07.294735Z"
+  "last_update": "2026-12-19T07:38:56.545610Z"
 }
