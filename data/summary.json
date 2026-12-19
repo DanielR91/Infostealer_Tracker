@@ -1127,8 +1127,8 @@
     },
     {
       "name": "MX",
-      "percent": 37.6425855513308,
-      "total_victims": 263,
+      "percent": 37.5,
+      "total_victims": 264,
       "stealer_victims": 99
     },
     {
@@ -1439,8 +1439,8 @@
     },
     {
       "name": "CH",
-      "percent": 22.167487684729064,
-      "total_victims": 203,
+      "percent": 22.058823529411764,
+      "total_victims": 204,
       "stealer_victims": 45
     },
     {
@@ -1481,8 +1481,8 @@
     },
     {
       "name": "GB",
-      "percent": 19.75,
-      "total_victims": 800,
+      "percent": 19.72534332084894,
+      "total_victims": 801,
       "stealer_victims": 158
     },
     {
@@ -1493,8 +1493,8 @@
     },
     {
       "name": "US",
-      "percent": 19.387383007171508,
-      "total_victims": 8227,
+      "percent": 19.373253977893842,
+      "total_victims": 8233,
       "stealer_victims": 1595
     },
     {
@@ -2076,12 +2076,6 @@
       "stealer_victims": 17
     },
     {
-      "group": "Barracuda",
-      "percent": 36.0,
-      "total_victims": 25,
-      "stealer_victims": 9
-    },
-    {
       "group": "L Group",
       "percent": 35.714285714285715,
       "total_victims": 28,
@@ -2104,6 +2098,12 @@
       "percent": 34.810126582278485,
       "total_victims": 158,
       "stealer_victims": 55
+    },
+    {
+      "group": "Barracuda",
+      "percent": 34.61538461538461,
+      "total_victims": 26,
+      "stealer_victims": 9
     },
     {
       "group": "lockbit3",
@@ -2292,12 +2292,6 @@
       "stealer_victims": 230
     },
     {
-      "group": "metaencryptor",
-      "percent": 25.0,
-      "total_victims": 56,
-      "stealer_victims": 14
-    },
-    {
       "group": "linkc",
       "percent": 25.0,
       "total_victims": 4,
@@ -2338,12 +2332,6 @@
       "percent": 25.0,
       "total_victims": 8,
       "stealer_victims": 2
-    },
-    {
-      "group": "Falcon",
-      "percent": 25.0,
-      "total_victims": 12,
-      "stealer_victims": 3
     },
     {
       "group": "Syntax",
@@ -2392,6 +2380,12 @@
       "percent": 23.52941176470588,
       "total_victims": 17,
       "stealer_victims": 4
+    },
+    {
+      "group": "metaencryptor",
+      "percent": 22.950819672131146,
+      "total_victims": 61,
+      "stealer_victims": 14
     },
     {
       "group": "blackbyte",
@@ -2452,6 +2446,12 @@
       "percent": 21.644295302013422,
       "total_victims": 596,
       "stealer_victims": 129
+    },
+    {
+      "group": "Falcon",
+      "percent": 21.428571428571427,
+      "total_victims": 14,
+      "stealer_victims": 3
     },
     {
       "group": "cephalus",
@@ -2791,8 +2791,8 @@
     },
     {
       "group": "qilin",
-      "percent": 4.79285134037368,
-      "total_victims": 2462,
+      "percent": 4.790905399918798,
+      "total_victims": 2463,
       "stealer_victims": 118
     },
     {
@@ -2946,5 +2946,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-19T07:38:56.545610Z"
+  "last_update": "2026-12-19T13:57:32.308021Z"
 }
