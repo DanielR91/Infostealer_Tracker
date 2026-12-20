@@ -1571,8 +1571,8 @@
     },
     {
       "name": "Unknown",
-      "percent": 8.223429014740109,
-      "total_victims": 1289,
+      "percent": 8.217054263565892,
+      "total_victims": 1290,
       "stealer_victims": 106
     },
     {
@@ -2587,8 +2587,8 @@
     },
     {
       "group": "emperador",
-      "percent": 14.814814814814813,
-      "total_victims": 81,
+      "percent": 14.634146341463413,
+      "total_victims": 82,
       "stealer_victims": 12
     },
     {
@@ -2946,5 +2946,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-20T00:44:24.131016Z"
+  "last_update": "2026-12-20T05:59:03.594973Z"
 }
