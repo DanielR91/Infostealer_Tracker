@@ -7901,207 +7901,6 @@
     "victims_hidden": false,
     "url": "https://www.ransomware.live/group/worldleaks"
   },
-  "shinyhunters": {
-    "group": "shinyhunters",
-    "description": "ShinyHunters is a financially motivated data-theft and extortion group active since 2020, responsible for high-profile breaches including Ticketmaster (via Snowflake) and PowerSchool; by 2025 they launched a RaaS offering called \"shinysp1d3r,\" and in August 2025 French authorities arrested four members.",
-    "added_date": "2025-10-03",
-    "victims": 161,
-    "firstseen": "2024-04-23T00:00:00+00:00",
-    "lastseen": "2026-09-24T08:44:46.503372+00:00",
-    "ttps": [
-      {
-        "tactic_name": "Initial Access",
-        "tactic_id": "TA0001",
-        "techniques": [
-          {
-            "technique_name": "Unsecured Credentials: Private Keys",
-            "technique_id": "T1552.004",
-            "technique_details": "Scanning GitHub/Bitbucket repositories for exposed API keys and OAuth tokens (Secret Hunting)."
-          },
-          {
-            "technique_name": "Phishing: Spearphishing Voice (Vishing)",
-            "technique_id": "T1566.003",
-            "technique_details": "Voice calls to helpdesk pretending to be employees to obtain password reset or MFA bypass."
-          }
-        ]
-      },
-      {
-        "tactic_name": "Lateral Movement",
-        "tactic_id": "TA0008",
-        "techniques": [
-          {
-            "technique_name": "Use Alternate Authentication Material: Application Access Token",
-            "technique_id": "T1550.001",
-            "technique_details": "Use of malicious \"Connected\" OAuth applications to maintain persistent access to Salesforce and Microsoft 365 environments without needing passwords."
-          }
-        ]
-      },
-      {
-        "tactic_name": "Collection",
-        "tactic_id": "TA0009",
-        "techniques": [
-          {
-            "technique_name": "Data from Information Repositories",
-            "technique_id": "T1213",
-            "technique_details": "Frequent targets include Confluence, Jira, and SharePoint to collect internal documentation and plaintext credentials."
-          }
-        ]
-      },
-      {
-        "tactic_name": "Exfiltration",
-        "tactic_id": "TA0010",
-        "techniques": [
-          {
-            "technique_name": "Exfiltration Over Web Service",
-            "technique_id": "T1567",
-            "technique_details": "Use of legitimate cloud tools and native APIs to \"drain\" data from CRMs (Salesforce) directly to C2 servers."
-          }
-        ]
-      },
-      {
-        "tactic_name": "Impact",
-        "tactic_id": "TA0040",
-        "techniques": [
-          {
-            "technique_name": "Data Encrypted for Impact",
-            "technique_id": "T1486",
-            "technique_details": ""
-          }
-        ]
-      },
-      {
-        "tactic_name": "Reconnaissance",
-        "tactic_id": "TA0043",
-        "techniques": [
-          {
-            "technique_name": "Phishing for Information: Spearphishing Attachment",
-            "technique_id": "T1598.002",
-            "technique_details": ""
-          }
-        ]
-      }
-    ],
-    "vulnerabilities": [
-      {
-        "Vendor": "Oracle",
-        "Product": "Oracle E-Business Suite (EBS)",
-        "CVE": "CVE-2025-61882",
-        "CVSS": 9.8,
-        "severity": "CRITICAL"
-      },
-      {
-        "Vendor": "Oracle",
-        "Product": "Oracle PeopleSoft (PeopleTools)",
-        "CVE": "CVE-2026-35273",
-        "CVSS": 9.8,
-        "severity": "CRITICAL"
-      },
-      {
-        "Vendor": "Cisco",
-        "Product": "Cisco Unified Communications",
-        "CVE": "CVE-2026-20045",
-        "CVSS": 8.2,
-        "severity": "HIGH"
-      },
-      {
-        "Vendor": "Snowflake",
-        "Product": "Snowflake (credential stuffing / no MFA)",
-        "CVE": "OAuth Abuse",
-        "CVSS": null,
-        "severity": "UNKNOWN"
-      }
-    ],
-    "tools": {},
-    "locations": [
-      {
-        "fqdn": "toolatedhs5dtr2pv6h5kdraneak5gs3sxrecqhoufc5e45edior7mqd.onion",
-        "title": "SH",
-        "slug": "http://toolatedhs5dtr2pv6h5kdraneak5gs3sxrecqhoufc5e45edior7mqd.onion",
-        "type": "DLS",
-        "available": false,
-        "captcha": false,
-        "seized": false
-      },
-      {
-        "fqdn": "shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion",
-        "title": "Loading http://shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion/",
-        "slug": "http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion",
-        "type": "DLS",
-        "available": false,
-        "captcha": false,
-        "seized": false
-      },
-      {
-        "fqdn": "91.215.85.103",
-        "title": "// SH",
-        "slug": "http://91.215.85.103",
-        "type": "Files",
-        "available": true,
-        "captcha": false,
-        "seized": false
-      },
-      {
-        "fqdn": "91.215.85.22",
-        "title": "// SH",
-        "slug": "http://91.215.85.22",
-        "type": "Files",
-        "available": false,
-        "captcha": false,
-        "seized": false
-      },
-      {
-        "fqdn": "breachforums.hn",
-        "title": "This Domain Has Been Seized",
-        "slug": "https://breachforums.hn/",
-        "type": "DLS",
-        "available": true,
-        "captcha": false,
-        "seized": true
-      },
-      {
-        "fqdn": "espeonsh2drryv4bsonur5ud7d6gooho2mvktqdmakdpoxkwwersinid.onion",
-        "title": "DDOS Protection",
-        "slug": "http://espeonsh2drryv4bsonur5ud7d6gooho2mvktqdmakdpoxkwwersinid.onion",
-        "type": "DLS",
-        "available": false,
-        "captcha": true,
-        "seized": false
-      },
-      {
-        "fqdn": "91.202.233.104",
-        "title": "// SH",
-        "slug": "http://91.202.233.104",
-        "type": "Files",
-        "available": false,
-        "captcha": false,
-        "seized": false
-      },
-      {
-        "fqdn": "176.120.22.24",
-        "title": "// SH",
-        "slug": "http://176.120.22.24",
-        "type": "Files",
-        "available": false,
-        "captcha": false,
-        "seized": false
-      },
-      {
-        "fqdn": "shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion",
-        "title": "SH",
-        "slug": "http://shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion",
-        "type": "DLS",
-        "available": false,
-        "captcha": false,
-        "seized": true
-      }
-    ],
-    "has_negotiations": false,
-    "negotiation_count": 0,
-    "has_ransomnote": false,
-    "ransomnotes_count": 0,
-    "victims_hidden": false,
-    "url": "https://www.ransomware.live/group/shinyhunters"
-  },
   "pear": {
     "group": "pear",
     "description": "Pure Extraction And Ransom (PEAR) Team is the community of highly responsible and strictly disciplined members. We are a private team and have nothing common with any other threat actors. We've been monitoring this field for a long-long time. So, we understand all the processes and know well how it all works.",
@@ -8521,5 +8320,206 @@
     "ransomnotes_count": 0,
     "victims_hidden": false,
     "url": "https://www.ransomware.live/group/pear"
+  },
+  "shinyhunters": {
+    "group": "shinyhunters",
+    "description": "ShinyHunters is a financially motivated data-theft and extortion group active since 2020, responsible for high-profile breaches including Ticketmaster (via Snowflake) and PowerSchool; by 2025 they launched a RaaS offering called \"shinysp1d3r,\" and in August 2025 French authorities arrested four members.",
+    "added_date": "2025-10-03",
+    "victims": 161,
+    "firstseen": "2024-04-23T00:00:00+00:00",
+    "lastseen": "2026-09-24T08:44:46.503372+00:00",
+    "ttps": [
+      {
+        "tactic_name": "Initial Access",
+        "tactic_id": "TA0001",
+        "techniques": [
+          {
+            "technique_name": "Unsecured Credentials: Private Keys",
+            "technique_id": "T1552.004",
+            "technique_details": "Scanning GitHub/Bitbucket repositories for exposed API keys and OAuth tokens (Secret Hunting)."
+          },
+          {
+            "technique_name": "Phishing: Spearphishing Voice (Vishing)",
+            "technique_id": "T1566.003",
+            "technique_details": "Voice calls to helpdesk pretending to be employees to obtain password reset or MFA bypass."
+          }
+        ]
+      },
+      {
+        "tactic_name": "Lateral Movement",
+        "tactic_id": "TA0008",
+        "techniques": [
+          {
+            "technique_name": "Use Alternate Authentication Material: Application Access Token",
+            "technique_id": "T1550.001",
+            "technique_details": "Use of malicious \"Connected\" OAuth applications to maintain persistent access to Salesforce and Microsoft 365 environments without needing passwords."
+          }
+        ]
+      },
+      {
+        "tactic_name": "Collection",
+        "tactic_id": "TA0009",
+        "techniques": [
+          {
+            "technique_name": "Data from Information Repositories",
+            "technique_id": "T1213",
+            "technique_details": "Frequent targets include Confluence, Jira, and SharePoint to collect internal documentation and plaintext credentials."
+          }
+        ]
+      },
+      {
+        "tactic_name": "Exfiltration",
+        "tactic_id": "TA0010",
+        "techniques": [
+          {
+            "technique_name": "Exfiltration Over Web Service",
+            "technique_id": "T1567",
+            "technique_details": "Use of legitimate cloud tools and native APIs to \"drain\" data from CRMs (Salesforce) directly to C2 servers."
+          }
+        ]
+      },
+      {
+        "tactic_name": "Impact",
+        "tactic_id": "TA0040",
+        "techniques": [
+          {
+            "technique_name": "Data Encrypted for Impact",
+            "technique_id": "T1486",
+            "technique_details": ""
+          }
+        ]
+      },
+      {
+        "tactic_name": "Reconnaissance",
+        "tactic_id": "TA0043",
+        "techniques": [
+          {
+            "technique_name": "Phishing for Information: Spearphishing Attachment",
+            "technique_id": "T1598.002",
+            "technique_details": ""
+          }
+        ]
+      }
+    ],
+    "vulnerabilities": [
+      {
+        "Vendor": "Oracle",
+        "Product": "Oracle E-Business Suite (EBS)",
+        "CVE": "CVE-2025-61882",
+        "CVSS": 9.8,
+        "severity": "CRITICAL"
+      },
+      {
+        "Vendor": "Oracle",
+        "Product": "Oracle PeopleSoft (PeopleTools)",
+        "CVE": "CVE-2026-35273",
+        "CVSS": 9.8,
+        "severity": "CRITICAL"
+      },
+      {
+        "Vendor": "Cisco",
+        "Product": "Cisco Unified Communications",
+        "CVE": "CVE-2026-20045",
+        "CVSS": 8.2,
+        "severity": "HIGH"
+      },
+      {
+        "Vendor": "Snowflake",
+        "Product": "Snowflake (credential stuffing / no MFA)",
+        "CVE": "OAuth Abuse",
+        "CVSS": null,
+        "severity": "UNKNOWN"
+      }
+    ],
+    "tools": {},
+    "locations": [
+      {
+        "fqdn": "toolatedhs5dtr2pv6h5kdraneak5gs3sxrecqhoufc5e45edior7mqd.onion",
+        "title": "SH",
+        "slug": "http://toolatedhs5dtr2pv6h5kdraneak5gs3sxrecqhoufc5e45edior7mqd.onion",
+        "type": "DLS",
+        "available": false,
+        "captcha": false,
+        "seized": false
+      },
+      {
+        "fqdn": "shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion",
+        "title": "Loading http://shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion/",
+        "slug": "http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion",
+        "type": "DLS",
+        "available": false,
+        "captcha": false,
+        "seized": false
+      },
+      {
+        "fqdn": "91.215.85.103",
+        "title": "// SH",
+        "slug": "http://91.215.85.103",
+        "type": "Files",
+        "available": true,
+        "captcha": false,
+        "seized": false
+      },
+      {
+        "fqdn": "91.215.85.22",
+        "title": "// SH",
+        "slug": "http://91.215.85.22",
+        "type": "Files",
+        "available": false,
+        "captcha": false,
+        "seized": false
+      },
+      {
+        "fqdn": "breachforums.hn",
+        "title": "This Domain Has Been Seized",
+        "slug": "https://breachforums.hn/",
+        "type": "DLS",
+        "available": true,
+        "captcha": false,
+        "seized": true
+      },
+      {
+        "fqdn": "espeonsh2drryv4bsonur5ud7d6gooho2mvktqdmakdpoxkwwersinid.onion",
+        "title": "DDOS Protection",
+        "slug": "http://espeonsh2drryv4bsonur5ud7d6gooho2mvktqdmakdpoxkwwersinid.onion",
+        "type": "DLS",
+        "available": false,
+        "captcha": true,
+        "seized": false
+      },
+      {
+        "fqdn": "91.202.233.104",
+        "title": "// SH",
+        "slug": "http://91.202.233.104",
+        "type": "Files",
+        "available": false,
+        "captcha": false,
+        "seized": false
+      },
+      {
+        "fqdn": "176.120.22.24",
+        "title": "// SH",
+        "slug": "http://176.120.22.24",
+        "type": "Files",
+        "available": false,
+        "captcha": false,
+        "seized": false
+      },
+      {
+        "fqdn": "shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion",
+        "title": "SH",
+        "slug": "http://shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion",
+        "type": "DLS",
+        "available": false,
+        "captcha": false,
+        "seized": true
+      }
+    ],
+    "has_negotiations": false,
+    "negotiation_count": 0,
+    "has_ransomnote": false,
+    "ransomnotes_count": 0,
+    "victims_hidden": false,
+    "url": "https://www.ransomware.live/group/shinyhunters"
   }
 }
