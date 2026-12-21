@@ -1493,8 +1493,8 @@
     },
     {
       "name": "US",
-      "percent": 19.36734941219246,
-      "total_victims": 8251,
+      "percent": 19.34156378600823,
+      "total_victims": 8262,
       "stealer_victims": 1598
     },
     {
@@ -2437,8 +2437,8 @@
     },
     {
       "group": "rhysida",
-      "percent": 21.35922330097087,
-      "total_victims": 206,
+      "percent": 21.256038647342994,
+      "total_victims": 207,
       "stealer_victims": 44
     },
     {
@@ -2718,12 +2718,6 @@
       "stealer_victims": 2
     },
     {
-      "group": "N0n",
-      "percent": 7.242990654205607,
-      "total_victims": 428,
-      "stealer_victims": 31
-    },
-    {
       "group": "weyhro",
       "percent": 7.142857142857142,
       "total_victims": 14,
@@ -2734,6 +2728,12 @@
       "percent": 7.142857142857142,
       "total_victims": 98,
       "stealer_victims": 7
+    },
+    {
+      "group": "N0n",
+      "percent": 7.077625570776255,
+      "total_victims": 438,
+      "stealer_victims": 31
     },
     {
       "group": "sinobi",
@@ -2946,5 +2946,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-20T21:20:42.928011Z"
+  "last_update": "2026-12-21T01:01:32.390214Z"
 }
