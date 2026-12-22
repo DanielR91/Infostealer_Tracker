@@ -1,47 +1,47 @@
 {
   "totals": {
-    "domains_tracked": 4562,
-    "employees_exposed": 298142,
-    "users_exposed": 39631288,
-    "thirdparties_exposed": 198920,
+    "domains_tracked": 4575,
+    "employees_exposed": 298283,
+    "users_exposed": 39637719,
+    "thirdparties_exposed": 199295,
     "stealer_families_count": 21
   },
   "families": [
     {
       "name": "RedLine",
-      "count": 2155389
+      "count": 2156658
     },
     {
       "name": "Generic Stealer",
-      "count": 1174234
+      "count": 1175068
     },
     {
       "name": "Lumma",
-      "count": 1074713
+      "count": 1075813
     },
     {
       "name": "Raccoon",
-      "count": 580227
+      "count": 580628
     },
     {
       "name": "Vidar",
-      "count": 239898
+      "count": 240047
     },
     {
       "name": "Azorult",
-      "count": 238947
+      "count": 239066
     },
     {
       "name": "StealC",
-      "count": 214041
+      "count": 214266
     },
     {
       "name": "Acreed",
-      "count": 75070
+      "count": 75074
     },
     {
       "name": "CRYPTBOT",
-      "count": 24252
+      "count": 24262
     },
     {
       "name": "Remus",
@@ -49,11 +49,11 @@
     },
     {
       "name": "Mystic",
-      "count": 7616
+      "count": 7626
     },
     {
       "name": "Atomic",
-      "count": 7281
+      "count": 7293
     },
     {
       "name": "DarkCrystal",
@@ -61,15 +61,15 @@
     },
     {
       "name": "Taurus",
-      "count": 6180
+      "count": 6185
     },
     {
       "name": "Predator",
-      "count": 5522
+      "count": 5524
     },
     {
       "name": "Ficker",
-      "count": 5225
+      "count": 5227
     },
     {
       "name": "Warden Stealer",
@@ -187,25 +187,25 @@
     },
     {
       "month": "2026-12",
-      "count": 393
+      "count": 406
     }
   ],
   "sectors": [
     {
       "name": "Financial Services",
-      "count": 107055
+      "count": 107057
     },
     {
       "name": "Technology",
-      "count": 106470
+      "count": 106487
     },
     {
       "name": "Education",
-      "count": 75916
+      "count": 76311
     },
     {
       "name": "Professional Services",
-      "count": 71723
+      "count": 71808
     },
     {
       "name": "Energy & Utilities",
@@ -225,11 +225,11 @@
     },
     {
       "name": "Healthcare",
-      "count": 14544
+      "count": 14546
     },
     {
       "name": "Transportation",
-      "count": 14141
+      "count": 14153
     },
     {
       "name": "Manufacturing",
@@ -237,7 +237,7 @@
     },
     {
       "name": "Not Found",
-      "count": 11751
+      "count": 11752
     },
     {
       "name": "Hospitality",
@@ -245,7 +245,7 @@
     },
     {
       "name": "Other",
-      "count": 1943
+      "count": 1945
     },
     {
       "name": "Unknown",
@@ -255,7 +255,7 @@
   "countries": [
     {
       "name": "US",
-      "count": 1603
+      "count": 1605
     },
     {
       "name": "BR",
@@ -267,7 +267,7 @@
     },
     {
       "name": "GB",
-      "count": 161
+      "count": 162
     },
     {
       "name": "FR",
@@ -287,7 +287,7 @@
     },
     {
       "name": "Unknown",
-      "count": 109
+      "count": 110
     },
     {
       "name": "MX",
@@ -303,7 +303,7 @@
     },
     {
       "name": "AU",
-      "count": 68
+      "count": 72
     },
     {
       "name": "TH",
@@ -331,7 +331,7 @@
     },
     {
       "name": "CH",
-      "count": 48
+      "count": 49
     },
     {
       "name": "CO",
@@ -362,12 +362,12 @@
       "count": 30
     },
     {
-      "name": "SE",
+      "name": "BE",
       "count": 29
     },
     {
-      "name": "BE",
-      "count": 28
+      "name": "SE",
+      "count": 29
     },
     {
       "name": "CL",
@@ -426,15 +426,15 @@
       "count": 16
     },
     {
+      "name": "EC",
+      "count": 16
+    },
+    {
       "name": "HK",
       "count": 16
     },
     {
       "name": "VE",
-      "count": 15
-    },
-    {
-      "name": "EC",
       "count": 15
     },
     {
@@ -454,15 +454,15 @@
       "count": 13
     },
     {
+      "name": "NZ",
+      "count": 13
+    },
+    {
       "name": "GR",
       "count": 12
     },
     {
       "name": "DO",
-      "count": 12
-    },
-    {
-      "name": "NZ",
       "count": 12
     },
     {
@@ -538,6 +538,10 @@
       "count": 5
     },
     {
+      "name": "LK",
+      "count": 5
+    },
+    {
       "name": "PA",
       "count": 5
     },
@@ -567,10 +571,6 @@
     },
     {
       "name": "LB",
-      "count": 4
-    },
-    {
-      "name": "LK",
       "count": 4
     },
     {
@@ -929,9 +929,9 @@
     },
     {
       "name": "EC",
-      "percent": 51.724137931034484,
-      "total_victims": 29,
-      "stealer_victims": 15
+      "percent": 53.333333333333336,
+      "total_victims": 30,
+      "stealer_victims": 16
     },
     {
       "name": "MN",
@@ -1162,6 +1162,12 @@
       "stealer_victims": 17
     },
     {
+      "name": "NZ",
+      "percent": 34.21052631578947,
+      "total_victims": 38,
+      "stealer_victims": 13
+    },
+    {
       "name": "FR",
       "percent": 33.54430379746836,
       "total_victims": 474,
@@ -1178,6 +1184,12 @@
       "percent": 33.33333333333333,
       "total_victims": 3,
       "stealer_victims": 1
+    },
+    {
+      "name": "LK",
+      "percent": 33.33333333333333,
+      "total_victims": 15,
+      "stealer_victims": 5
     },
     {
       "name": "UY",
@@ -1244,12 +1256,6 @@
       "percent": 33.33333333333333,
       "total_victims": 3,
       "stealer_victims": 1
-    },
-    {
-      "name": "NZ",
-      "percent": 32.432432432432435,
-      "total_victims": 37,
-      "stealer_victims": 12
     },
     {
       "name": "MY",
@@ -1330,10 +1336,10 @@
       "stealer_victims": 12
     },
     {
-      "name": "LK",
-      "percent": 28.57142857142857,
-      "total_victims": 14,
-      "stealer_victims": 4
+      "name": "BE",
+      "percent": 28.999999999999996,
+      "total_victims": 100,
+      "stealer_victims": 29
     },
     {
       "name": "NA",
@@ -1346,12 +1352,6 @@
       "percent": 28.57142857142857,
       "total_victims": 7,
       "stealer_victims": 2
-    },
-    {
-      "name": "BE",
-      "percent": 28.28282828282828,
-      "total_victims": 99,
-      "stealer_victims": 28
     },
     {
       "name": "SG",
@@ -1414,16 +1414,16 @@
       "stealer_victims": 60
     },
     {
+      "name": "CH",
+      "percent": 23.004694835680752,
+      "total_victims": 213,
+      "stealer_victims": 49
+    },
+    {
       "name": "PT",
       "percent": 22.857142857142858,
       "total_victims": 70,
       "stealer_victims": 16
-    },
-    {
-      "name": "CH",
-      "percent": 22.641509433962266,
-      "total_victims": 212,
-      "stealer_victims": 48
     },
     {
       "name": "MT",
@@ -1444,6 +1444,12 @@
       "stealer_victims": 2
     },
     {
+      "name": "AU",
+      "percent": 22.153846153846153,
+      "total_victims": 325,
+      "stealer_victims": 72
+    },
+    {
       "name": "HU",
       "percent": 21.73913043478261,
       "total_victims": 23,
@@ -1454,12 +1460,6 @@
       "percent": 21.34831460674157,
       "total_victims": 89,
       "stealer_victims": 19
-    },
-    {
-      "name": "AU",
-      "percent": 21.18380062305296,
-      "total_victims": 321,
-      "stealer_victims": 68
     },
     {
       "name": "AT",
@@ -1475,9 +1475,9 @@
     },
     {
       "name": "GB",
-      "percent": 20.125,
-      "total_victims": 800,
-      "stealer_victims": 161
+      "percent": 20.224719101123593,
+      "total_victims": 801,
+      "stealer_victims": 162
     },
     {
       "name": "SV",
@@ -1499,9 +1499,9 @@
     },
     {
       "name": "US",
-      "percent": 19.376284298319835,
-      "total_victims": 8273,
-      "stealer_victims": 1603
+      "percent": 19.372359686179845,
+      "total_victims": 8285,
+      "stealer_victims": 1605
     },
     {
       "name": "IT",
@@ -1511,8 +1511,8 @@
     },
     {
       "name": "DE",
-      "percent": 18.412348401323044,
-      "total_victims": 907,
+      "percent": 18.371837183718373,
+      "total_victims": 909,
       "stealer_victims": 167
     },
     {
@@ -1577,9 +1577,9 @@
     },
     {
       "name": "Unknown",
-      "percent": 8.423493044822257,
-      "total_victims": 1294,
-      "stealer_victims": 109
+      "percent": 8.481110254433307,
+      "total_victims": 1297,
+      "stealer_victims": 110
     },
     {
       "name": "BS",
@@ -1794,6 +1794,12 @@
       "stealer_victims": 21
     },
     {
+      "group": "2027 Dataleaks",
+      "percent": 59.589041095890416,
+      "total_victims": 146,
+      "stealer_victims": 87
+    },
+    {
       "group": "Climax Inc",
       "percent": 58.333333333333336,
       "total_victims": 24,
@@ -1810,12 +1816,6 @@
       "percent": 57.14285714285714,
       "total_victims": 21,
       "stealer_victims": 12
-    },
-    {
-      "group": "2027 Dataleaks",
-      "percent": 57.03703703703704,
-      "total_victims": 135,
-      "stealer_victims": 77
     },
     {
       "group": "fulcrumsec",
@@ -2004,16 +2004,16 @@
       "stealer_victims": 492
     },
     {
+      "group": "interlock",
+      "percent": 38.0,
+      "total_victims": 150,
+      "stealer_victims": 57
+    },
+    {
       "group": "Barracuda",
       "percent": 37.93103448275862,
       "total_victims": 29,
       "stealer_victims": 11
-    },
-    {
-      "group": "interlock",
-      "percent": 37.58389261744966,
-      "total_victims": 149,
-      "stealer_victims": 56
     },
     {
       "group": "VanHelsing",
@@ -2173,8 +2173,8 @@
     },
     {
       "group": "Global Secret Group",
-      "percent": 32.78688524590164,
-      "total_victims": 61,
+      "percent": 31.746031746031743,
+      "total_victims": 63,
       "stealer_victims": 20
     },
     {
@@ -2293,8 +2293,8 @@
     },
     {
       "group": "incransom",
-      "percent": 25.813692480359148,
-      "total_victims": 891,
+      "percent": 25.784753363228702,
+      "total_victims": 892,
       "stealer_victims": 230
     },
     {
@@ -2437,8 +2437,8 @@
     },
     {
       "group": "rhysida",
-      "percent": 21.634615384615387,
-      "total_victims": 208,
+      "percent": 21.5311004784689,
+      "total_victims": 209,
       "stealer_victims": 45
     },
     {
@@ -2592,6 +2592,12 @@
       "stealer_victims": 7
     },
     {
+      "group": "spacebears",
+      "percent": 15.217391304347828,
+      "total_victims": 138,
+      "stealer_victims": 21
+    },
+    {
       "group": "AiLock",
       "percent": 14.814814814814813,
       "total_victims": 54,
@@ -2610,12 +2616,6 @@
       "stealer_victims": 2
     },
     {
-      "group": "spacebears",
-      "percent": 13.970588235294118,
-      "total_victims": 136,
-      "stealer_victims": 19
-    },
-    {
       "group": "Majinahanashi",
       "percent": 13.88888888888889,
       "total_victims": 36,
@@ -2628,28 +2628,28 @@
       "stealer_victims": 5
     },
     {
-      "group": "Vortex",
-      "percent": 10.76923076923077,
-      "total_victims": 65,
-      "stealer_victims": 7
-    },
-    {
-      "group": "Aoqin",
-      "percent": 10.714285714285714,
-      "total_victims": 28,
-      "stealer_victims": 3
-    },
-    {
       "group": "global",
       "percent": 10.526315789473683,
       "total_victims": 38,
       "stealer_victims": 4
     },
     {
+      "group": "Vortex",
+      "percent": 10.44776119402985,
+      "total_victims": 67,
+      "stealer_victims": 7
+    },
+    {
       "group": "Spirals",
       "percent": 10.0,
       "total_victims": 10,
       "stealer_victims": 1
+    },
+    {
+      "group": "Aoqin",
+      "percent": 10.0,
+      "total_victims": 30,
+      "stealer_victims": 3
     },
     {
       "group": "Orova",
@@ -2826,16 +2826,16 @@
       "stealer_victims": 1
     },
     {
-      "group": "Dark Project",
-      "percent": 3.7735849056603774,
-      "total_victims": 53,
-      "stealer_victims": 2
-    },
-    {
       "group": "play",
       "percent": 3.6418816388467374,
       "total_victims": 659,
       "stealer_victims": 24
+    },
+    {
+      "group": "Dark Project",
+      "percent": 3.4482758620689653,
+      "total_victims": 58,
+      "stealer_victims": 2
     },
     {
       "group": "handala",
@@ -2952,5 +2952,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-21T18:46:09.196486Z"
+  "last_update": "2026-12-22T01:15:13.459896Z"
 }
