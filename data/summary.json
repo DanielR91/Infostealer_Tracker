@@ -1,9 +1,9 @@
 {
   "totals": {
-    "domains_tracked": 4577,
+    "domains_tracked": 4578,
     "employees_exposed": 298285,
-    "users_exposed": 39638267,
-    "thirdparties_exposed": 199296,
+    "users_exposed": 39638305,
+    "thirdparties_exposed": 199297,
     "stealer_families_count": 21
   },
   "families": [
@@ -187,7 +187,7 @@
     },
     {
       "month": "2026-12",
-      "count": 408
+      "count": 409
     }
   ],
   "sectors": [
@@ -213,7 +213,7 @@
     },
     {
       "name": "Government & Defense",
-      "count": 21852
+      "count": 21853
     },
     {
       "name": "Retail & E-Commerce",
@@ -255,7 +255,7 @@
   "countries": [
     {
       "name": "US",
-      "count": 1606
+      "count": 1608
     },
     {
       "name": "BR",
@@ -267,7 +267,7 @@
     },
     {
       "name": "GB",
-      "count": 162
+      "count": 161
     },
     {
       "name": "FR",
@@ -898,16 +898,16 @@
       "stealer_victims": 5
     },
     {
-      "name": "VE",
-      "percent": 60.0,
-      "total_victims": 25,
-      "stealer_victims": 15
-    },
-    {
       "name": "KE",
       "percent": 59.09090909090909,
       "total_victims": 22,
       "stealer_victims": 13
+    },
+    {
+      "name": "VE",
+      "percent": 57.692307692307686,
+      "total_victims": 26,
+      "stealer_victims": 15
     },
     {
       "name": "CR",
@@ -1457,8 +1457,8 @@
     },
     {
       "name": "IL",
-      "percent": 21.34831460674157,
-      "total_victims": 89,
+      "percent": 21.11111111111111,
+      "total_victims": 90,
       "stealer_victims": 19
     },
     {
@@ -1475,9 +1475,9 @@
     },
     {
       "name": "GB",
-      "percent": 20.17434620174346,
-      "total_victims": 803,
-      "stealer_victims": 162
+      "percent": 20.074812967581046,
+      "total_victims": 802,
+      "stealer_victims": 161
     },
     {
       "name": "SV",
@@ -1499,9 +1499,9 @@
     },
     {
       "name": "US",
-      "percent": 19.377413127413128,
-      "total_victims": 8288,
-      "stealer_victims": 1606
+      "percent": 19.389846858796574,
+      "total_victims": 8293,
+      "stealer_victims": 1608
     },
     {
       "name": "IT",
@@ -2202,12 +2202,6 @@
       "stealer_victims": 19
     },
     {
-      "group": "morpheus",
-      "percent": 29.629629629629626,
-      "total_victims": 27,
-      "stealer_victims": 8
-    },
-    {
       "group": "ransomhub",
       "percent": 29.184549356223176,
       "total_victims": 233,
@@ -2218,6 +2212,12 @@
       "percent": 28.57142857142857,
       "total_victims": 14,
       "stealer_victims": 4
+    },
+    {
+      "group": "morpheus",
+      "percent": 28.57142857142857,
+      "total_victims": 28,
+      "stealer_victims": 8
     },
     {
       "group": "bert",
@@ -2293,9 +2293,9 @@
     },
     {
       "group": "incransom",
-      "percent": 25.755879059350505,
-      "total_victims": 893,
-      "stealer_victims": 230
+      "percent": 25.81005586592179,
+      "total_victims": 895,
+      "stealer_victims": 231
     },
     {
       "group": "linkc",
@@ -2437,8 +2437,8 @@
     },
     {
       "group": "rhysida",
-      "percent": 21.5311004784689,
-      "total_victims": 209,
+      "percent": 21.428571428571427,
+      "total_victims": 210,
       "stealer_victims": 45
     },
     {
@@ -2641,8 +2641,8 @@
     },
     {
       "group": "Aoqin",
-      "percent": 10.0,
-      "total_victims": 30,
+      "percent": 9.67741935483871,
+      "total_victims": 31,
       "stealer_victims": 3
     },
     {
@@ -2870,7 +2870,7 @@
     {
       "group": "RunSomeWares",
       "percent": 0.0,
-      "total_victims": 8,
+      "total_victims": 9,
       "stealer_victims": 0
     },
     {
@@ -2952,5 +2952,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-22T08:39:56.922217Z"
+  "last_update": "2026-12-22T16:34:25.506231Z"
 }
