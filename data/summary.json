@@ -1415,8 +1415,8 @@
     },
     {
       "name": "CH",
-      "percent": 23.004694835680752,
-      "total_victims": 213,
+      "percent": 22.897196261682243,
+      "total_victims": 214,
       "stealer_victims": 49
     },
     {
@@ -1445,8 +1445,8 @@
     },
     {
       "name": "AU",
-      "percent": 22.153846153846153,
-      "total_victims": 325,
+      "percent": 22.085889570552148,
+      "total_victims": 326,
       "stealer_victims": 72
     },
     {
@@ -1499,8 +1499,8 @@
     },
     {
       "name": "US",
-      "percent": 19.506915213469632,
-      "total_victims": 8315,
+      "percent": 19.502224359745103,
+      "total_victims": 8317,
       "stealer_victims": 1622
     },
     {
@@ -1577,8 +1577,8 @@
     },
     {
       "name": "Unknown",
-      "percent": 8.468052347959969,
-      "total_victims": 1299,
+      "percent": 8.461538461538462,
+      "total_victims": 1300,
       "stealer_victims": 110
     },
     {
@@ -1788,16 +1788,16 @@
       "stealer_victims": 3
     },
     {
-      "group": "HYFLOCK",
-      "percent": 60.0,
-      "total_victims": 35,
-      "stealer_victims": 21
-    },
-    {
       "group": "2027 Dataleaks",
       "percent": 60.0,
       "total_victims": 145,
       "stealer_victims": 87
+    },
+    {
+      "group": "HYFLOCK",
+      "percent": 58.333333333333336,
+      "total_victims": 36,
+      "stealer_victims": 21
     },
     {
       "group": "fog",
@@ -2442,12 +2442,6 @@
       "stealer_victims": 45
     },
     {
-      "group": "Falcon",
-      "percent": 21.428571428571427,
-      "total_victims": 14,
-      "stealer_victims": 3
-    },
-    {
       "group": "cephalus",
       "percent": 21.052631578947366,
       "total_victims": 19,
@@ -2512,6 +2506,12 @@
       "percent": 19.637462235649547,
       "total_victims": 331,
       "stealer_victims": 65
+    },
+    {
+      "group": "Falcon",
+      "percent": 18.75,
+      "total_victims": 16,
+      "stealer_victims": 3
     },
     {
       "group": "dragonforce",
@@ -2664,12 +2664,6 @@
       "stealer_victims": 4
     },
     {
-      "group": "Spirals",
-      "percent": 9.090909090909092,
-      "total_victims": 11,
-      "stealer_victims": 1
-    },
-    {
       "group": "Wallstreet",
       "percent": 8.47457627118644,
       "total_victims": 59,
@@ -2689,6 +2683,12 @@
     },
     {
       "group": "Icarus",
+      "percent": 8.333333333333332,
+      "total_victims": 12,
+      "stealer_victims": 1
+    },
+    {
+      "group": "Spirals",
       "percent": 8.333333333333332,
       "total_victims": 12,
       "stealer_victims": 1
@@ -2803,8 +2803,8 @@
     },
     {
       "group": "qilin",
-      "percent": 4.783137413862992,
-      "total_victims": 2467,
+      "percent": 4.781199351701783,
+      "total_victims": 2468,
       "stealer_victims": 118
     },
     {
@@ -2958,5 +2958,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-23T02:01:32.975280Z"
+  "last_update": "2026-12-23T09:43:58.932905Z"
 }
