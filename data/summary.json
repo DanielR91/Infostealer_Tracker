@@ -1,8 +1,8 @@
 {
   "totals": {
-    "domains_tracked": 4625,
+    "domains_tracked": 4626,
     "employees_exposed": 298868,
-    "users_exposed": 39784638,
+    "users_exposed": 39784650,
     "thirdparties_exposed": 200172,
     "stealer_families_count": 21
   },
@@ -187,7 +187,7 @@
     },
     {
       "month": "2026-12",
-      "count": 456
+      "count": 457
     }
   ],
   "sectors": [
@@ -323,7 +323,7 @@
     },
     {
       "name": "ID",
-      "count": 54
+      "count": 55
     },
     {
       "name": "TR",
@@ -965,9 +965,9 @@
     },
     {
       "name": "ID",
-      "percent": 48.214285714285715,
-      "total_victims": 112,
-      "stealer_victims": 54
+      "percent": 48.67256637168141,
+      "total_victims": 113,
+      "stealer_victims": 55
     },
     {
       "name": "NG",
@@ -1006,16 +1006,16 @@
       "stealer_victims": 4
     },
     {
-      "name": "NO",
-      "percent": 43.90243902439025,
-      "total_victims": 41,
-      "stealer_victims": 18
-    },
-    {
       "name": "PY",
       "percent": 42.857142857142854,
       "total_victims": 14,
       "stealer_victims": 6
+    },
+    {
+      "name": "NO",
+      "percent": 42.857142857142854,
+      "total_victims": 42,
+      "stealer_victims": 18
     },
     {
       "name": "DZ",
@@ -1169,8 +1169,8 @@
     },
     {
       "name": "FR",
-      "percent": 33.61344537815126,
-      "total_victims": 476,
+      "percent": 33.542976939203356,
+      "total_victims": 477,
       "stealer_victims": 160
     },
     {
@@ -1511,8 +1511,8 @@
     },
     {
       "name": "CA",
-      "percent": 18.36998706338939,
-      "total_victims": 773,
+      "percent": 18.34625322997416,
+      "total_victims": 774,
       "stealer_victims": 142
     },
     {
@@ -2004,16 +2004,16 @@
       "stealer_victims": 59
     },
     {
+      "group": "Vexy Ransomware",
+      "percent": 38.297872340425535,
+      "total_victims": 47,
+      "stealer_victims": 18
+    },
+    {
       "group": "Barracuda",
       "percent": 37.93103448275862,
       "total_victims": 29,
       "stealer_victims": 11
-    },
-    {
-      "group": "Vexy Ransomware",
-      "percent": 37.77777777777778,
-      "total_victims": 45,
-      "stealer_victims": 17
     },
     {
       "group": "VanHelsing",
@@ -2623,8 +2623,8 @@
     },
     {
       "group": "Whitearmor",
-      "percent": 12.82051282051282,
-      "total_victims": 39,
+      "percent": 12.5,
+      "total_victims": 40,
       "stealer_victims": 5
     },
     {
@@ -2803,8 +2803,8 @@
     },
     {
       "group": "qilin",
-      "percent": 4.773462783171521,
-      "total_victims": 2472,
+      "percent": 4.771532551556813,
+      "total_victims": 2473,
       "stealer_victims": 118
     },
     {
@@ -2958,5 +2958,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-24T18:32:28.936206Z"
+  "last_update": "2026-12-24T23:23:37.896861Z"
 }
