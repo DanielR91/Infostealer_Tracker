@@ -1259,8 +1259,8 @@
     },
     {
       "name": "MY",
-      "percent": 32.16783216783217,
-      "total_victims": 143,
+      "percent": 31.944444444444443,
+      "total_victims": 144,
       "stealer_victims": 46
     },
     {
@@ -1499,8 +1499,8 @@
     },
     {
       "name": "US",
-      "percent": 19.526840398703012,
-      "total_victims": 8327,
+      "percent": 19.52215151878977,
+      "total_victims": 8329,
       "stealer_victims": 1626
     },
     {
@@ -1577,8 +1577,8 @@
     },
     {
       "name": "Unknown",
-      "percent": 8.44205679201842,
-      "total_victims": 1303,
+      "percent": 8.358662613981762,
+      "total_victims": 1316,
       "stealer_victims": 110
     },
     {
@@ -1938,12 +1938,6 @@
       "stealer_victims": 5
     },
     {
-      "group": "everest",
-      "percent": 41.15384615384615,
-      "total_victims": 260,
-      "stealer_victims": 107
-    },
-    {
       "group": "embargo",
       "percent": 40.0,
       "total_victims": 25,
@@ -1978,6 +1972,12 @@
       "percent": 40.0,
       "total_victims": 5,
       "stealer_victims": 2
+    },
+    {
+      "group": "everest",
+      "percent": 39.05109489051095,
+      "total_victims": 274,
+      "stealer_victims": 107
     },
     {
       "group": "chaos",
@@ -2232,12 +2232,6 @@
       "stealer_victims": 4
     },
     {
-      "group": "Sanguis",
-      "percent": 28.57142857142857,
-      "total_victims": 14,
-      "stealer_victims": 4
-    },
-    {
       "group": "Black X",
       "percent": 28.000000000000004,
       "total_victims": 25,
@@ -2260,6 +2254,12 @@
       "percent": 26.666666666666668,
       "total_victims": 30,
       "stealer_victims": 8
+    },
+    {
+      "group": "Sanguis",
+      "percent": 26.666666666666668,
+      "total_victims": 15,
+      "stealer_victims": 4
     },
     {
       "group": "tengu",
@@ -2803,8 +2803,8 @@
     },
     {
       "group": "qilin",
-      "percent": 4.7753945770942945,
-      "total_victims": 2471,
+      "percent": 4.773462783171521,
+      "total_victims": 2472,
       "stealer_victims": 118
     },
     {
@@ -2958,5 +2958,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-23T22:44:16.685027Z"
+  "last_update": "2026-12-24T03:04:32.235081Z"
 }
