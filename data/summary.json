@@ -1,8 +1,8 @@
 {
   "totals": {
-    "domains_tracked": 4626,
+    "domains_tracked": 4627,
     "employees_exposed": 298868,
-    "users_exposed": 39784650,
+    "users_exposed": 39784662,
     "thirdparties_exposed": 200172,
     "stealer_families_count": 21
   },
@@ -187,7 +187,7 @@
     },
     {
       "month": "2026-12",
-      "count": 457
+      "count": 458
     }
   ],
   "sectors": [
@@ -318,12 +318,12 @@
       "count": 60
     },
     {
-      "name": "AE",
+      "name": "ID",
       "count": 56
     },
     {
-      "name": "ID",
-      "count": 55
+      "name": "AE",
+      "count": 56
     },
     {
       "name": "TR",
@@ -965,9 +965,9 @@
     },
     {
       "name": "ID",
-      "percent": 48.67256637168141,
-      "total_victims": 113,
-      "stealer_victims": 55
+      "percent": 49.122807017543856,
+      "total_victims": 114,
+      "stealer_victims": 56
     },
     {
       "name": "NG",
@@ -1499,8 +1499,8 @@
     },
     {
       "name": "US",
-      "percent": 19.623591464876526,
-      "total_victims": 8342,
+      "percent": 19.61888782358581,
+      "total_victims": 8344,
       "stealer_victims": 1637
     },
     {
@@ -1980,6 +1980,12 @@
       "stealer_victims": 2
     },
     {
+      "group": "Vexy Ransomware",
+      "percent": 39.58333333333333,
+      "total_victims": 48,
+      "stealer_victims": 19
+    },
+    {
       "group": "lockbit5",
       "percent": 39.09952606635071,
       "total_victims": 422,
@@ -2002,12 +2008,6 @@
       "percent": 38.311688311688314,
       "total_victims": 154,
       "stealer_victims": 59
-    },
-    {
-      "group": "Vexy Ransomware",
-      "percent": 38.297872340425535,
-      "total_victims": 47,
-      "stealer_victims": 18
     },
     {
       "group": "Barracuda",
@@ -2520,12 +2520,6 @@
       "stealer_victims": 9
     },
     {
-      "group": "Falcon",
-      "percent": 17.647058823529413,
-      "total_victims": 17,
-      "stealer_victims": 3
-    },
-    {
       "group": "Doommageddon",
       "percent": 17.391304347826086,
       "total_victims": 23,
@@ -2554,6 +2548,12 @@
       "percent": 16.666666666666664,
       "total_victims": 42,
       "stealer_victims": 7
+    },
+    {
+      "group": "Falcon",
+      "percent": 16.666666666666664,
+      "total_victims": 18,
+      "stealer_victims": 3
     },
     {
       "group": "Tempest",
@@ -2623,8 +2623,8 @@
     },
     {
       "group": "Whitearmor",
-      "percent": 12.5,
-      "total_victims": 40,
+      "percent": 12.195121951219512,
+      "total_victims": 41,
       "stealer_victims": 5
     },
     {
@@ -2958,5 +2958,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-24T23:23:37.896861Z"
+  "last_update": "2026-12-25T05:26:41.931029Z"
 }
