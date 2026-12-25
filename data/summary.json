@@ -1445,8 +1445,8 @@
     },
     {
       "name": "AU",
-      "percent": 22.085889570552148,
-      "total_victims": 326,
+      "percent": 22.018348623853214,
+      "total_victims": 327,
       "stealer_victims": 72
     },
     {
@@ -1457,8 +1457,8 @@
     },
     {
       "name": "IL",
-      "percent": 21.11111111111111,
-      "total_victims": 90,
+      "percent": 20.87912087912088,
+      "total_victims": 91,
       "stealer_victims": 19
     },
     {
@@ -1499,8 +1499,8 @@
     },
     {
       "name": "US",
-      "percent": 19.61888782358581,
-      "total_victims": 8344,
+      "percent": 19.614186436616343,
+      "total_victims": 8346,
       "stealer_victims": 1637
     },
     {
@@ -1577,8 +1577,8 @@
     },
     {
       "name": "Unknown",
-      "percent": 8.70552611657835,
-      "total_victims": 1321,
+      "percent": 8.69894099848714,
+      "total_victims": 1322,
       "stealer_victims": 115
     },
     {
@@ -1740,12 +1740,6 @@
       "stealer_victims": 2
     },
     {
-      "group": "TheCabal",
-      "percent": 66.66666666666666,
-      "total_victims": 6,
-      "stealer_victims": 4
-    },
-    {
       "group": "Memory Hole",
       "percent": 65.0,
       "total_victims": 20,
@@ -1810,6 +1804,12 @@
       "percent": 57.14285714285714,
       "total_victims": 21,
       "stealer_victims": 12
+    },
+    {
+      "group": "TheCabal",
+      "percent": 57.14285714285714,
+      "total_victims": 7,
+      "stealer_victims": 4
     },
     {
       "group": "fulcrumsec",
@@ -2287,8 +2287,8 @@
     },
     {
       "group": "incransom",
-      "percent": 25.78125,
-      "total_victims": 896,
+      "percent": 25.75250836120401,
+      "total_victims": 897,
       "stealer_victims": 231
     },
     {
@@ -2436,16 +2436,16 @@
       "stealer_victims": 9
     },
     {
-      "group": "rhysida",
-      "percent": 21.12676056338028,
-      "total_victims": 213,
-      "stealer_victims": 45
-    },
-    {
       "group": "cephalus",
       "percent": 21.052631578947366,
       "total_victims": 19,
       "stealer_victims": 4
+    },
+    {
+      "group": "rhysida",
+      "percent": 21.02803738317757,
+      "total_victims": 214,
+      "stealer_victims": 45
     },
     {
       "group": "pear",
@@ -2520,12 +2520,6 @@
       "stealer_victims": 9
     },
     {
-      "group": "Doommageddon",
-      "percent": 17.391304347826086,
-      "total_victims": 23,
-      "stealer_victims": 4
-    },
-    {
       "group": "8base",
       "percent": 17.24137931034483,
       "total_victims": 29,
@@ -2550,6 +2544,12 @@
       "stealer_victims": 7
     },
     {
+      "group": "Doommageddon",
+      "percent": 16.666666666666664,
+      "total_victims": 24,
+      "stealer_victims": 4
+    },
+    {
       "group": "Falcon",
       "percent": 16.666666666666664,
       "total_victims": 18,
@@ -2569,8 +2569,8 @@
     },
     {
       "group": "emperador",
-      "percent": 15.853658536585366,
-      "total_victims": 82,
+      "percent": 15.66265060240964,
+      "total_victims": 83,
       "stealer_victims": 13
     },
     {
@@ -2958,5 +2958,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-25T05:26:41.931029Z"
+  "last_update": "2026-12-25T13:25:48.073029Z"
 }
