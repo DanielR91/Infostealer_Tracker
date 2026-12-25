@@ -1,9 +1,9 @@
 {
   "totals": {
-    "domains_tracked": 4657,
-    "employees_exposed": 298898,
-    "users_exposed": 39788244,
-    "thirdparties_exposed": 200286,
+    "domains_tracked": 4658,
+    "employees_exposed": 298900,
+    "users_exposed": 39788251,
+    "thirdparties_exposed": 200292,
     "stealer_families_count": 21
   },
   "families": [
@@ -187,7 +187,7 @@
     },
     {
       "month": "2026-12",
-      "count": 488
+      "count": 489
     }
   ],
   "sectors": [
@@ -201,7 +201,7 @@
     },
     {
       "name": "Education",
-      "count": 76340
+      "count": 76348
     },
     {
       "name": "Professional Services",
@@ -299,7 +299,7 @@
     },
     {
       "name": "TW",
-      "count": 76
+      "count": 77
     },
     {
       "name": "AU",
@@ -1072,16 +1072,16 @@
       "stealer_victims": 2
     },
     {
+      "name": "TW",
+      "percent": 39.69072164948454,
+      "total_victims": 194,
+      "stealer_victims": 77
+    },
+    {
       "name": "VN",
       "percent": 39.39393939393939,
       "total_victims": 66,
       "stealer_victims": 26
-    },
-    {
-      "name": "TW",
-      "percent": 39.37823834196891,
-      "total_victims": 193,
-      "stealer_victims": 76
     },
     {
       "name": "CL",
@@ -1499,8 +1499,8 @@
     },
     {
       "name": "US",
-      "percent": 19.675262655205348,
-      "total_victims": 8376,
+      "percent": 19.672913931001553,
+      "total_victims": 8377,
       "stealer_victims": 1648
     },
     {
@@ -2449,8 +2449,8 @@
     },
     {
       "group": "pear",
-      "percent": 20.496894409937887,
-      "total_victims": 161,
+      "percent": 20.37037037037037,
+      "total_victims": 162,
       "stealer_victims": 33
     },
     {
@@ -2803,9 +2803,9 @@
     },
     {
       "group": "qilin",
-      "percent": 4.800322710770472,
-      "total_victims": 2479,
-      "stealer_victims": 119
+      "percent": 4.838709677419355,
+      "total_victims": 2480,
+      "stealer_victims": 120
     },
     {
       "group": "securotrop",
@@ -2958,5 +2958,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-25T19:40:02.340222Z"
+  "last_update": "2026-12-25T23:48:30.461599Z"
 }
