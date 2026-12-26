@@ -1,9 +1,9 @@
 {
   "totals": {
-    "domains_tracked": 4658,
+    "domains_tracked": 4659,
     "employees_exposed": 298900,
     "users_exposed": 39788251,
-    "thirdparties_exposed": 200292,
+    "thirdparties_exposed": 200295,
     "stealer_families_count": 21
   },
   "families": [
@@ -187,7 +187,7 @@
     },
     {
       "month": "2026-12",
-      "count": 489
+      "count": 490
     }
   ],
   "sectors": [
@@ -245,7 +245,7 @@
     },
     {
       "name": "Other",
-      "count": 1952
+      "count": 1955
     },
     {
       "name": "Unknown",
@@ -287,7 +287,7 @@
     },
     {
       "name": "Unknown",
-      "count": 115
+      "count": 116
     },
     {
       "name": "MX",
@@ -1499,8 +1499,8 @@
     },
     {
       "name": "US",
-      "percent": 19.672913931001553,
-      "total_victims": 8377,
+      "percent": 19.670565767486274,
+      "total_victims": 8378,
       "stealer_victims": 1648
     },
     {
@@ -1577,9 +1577,9 @@
     },
     {
       "name": "Unknown",
-      "percent": 8.692365835222978,
-      "total_victims": 1323,
-      "stealer_victims": 115
+      "percent": 8.761329305135952,
+      "total_victims": 1324,
+      "stealer_victims": 116
     },
     {
       "name": "BS",
@@ -1800,6 +1800,12 @@
       "stealer_victims": 60
     },
     {
+      "group": "Climax Inc",
+      "percent": 57.692307692307686,
+      "total_victims": 26,
+      "stealer_victims": 15
+    },
+    {
       "group": "kazu",
       "percent": 57.14285714285714,
       "total_victims": 21,
@@ -1822,12 +1828,6 @@
       "percent": 56.52173913043478,
       "total_victims": 161,
       "stealer_victims": 91
-    },
-    {
-      "group": "Climax Inc",
-      "percent": 56.00000000000001,
-      "total_victims": 25,
-      "stealer_victims": 14
     },
     {
       "group": "LeakBazaar",
@@ -1939,8 +1939,8 @@
     },
     {
       "group": "everest",
-      "percent": 40.57971014492754,
-      "total_victims": 276,
+      "percent": 40.43321299638989,
+      "total_victims": 277,
       "stealer_victims": 112
     },
     {
@@ -2958,5 +2958,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-25T23:48:30.461599Z"
+  "last_update": "2026-12-26T05:22:54.910709Z"
 }
