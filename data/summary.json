@@ -1,8 +1,8 @@
 {
   "totals": {
-    "domains_tracked": 4679,
-    "employees_exposed": 299043,
-    "users_exposed": 39795217,
+    "domains_tracked": 4680,
+    "employees_exposed": 299044,
+    "users_exposed": 39795221,
     "thirdparties_exposed": 200517,
     "stealer_families_count": 21
   },
@@ -187,7 +187,7 @@
     },
     {
       "month": "2026-12",
-      "count": 510
+      "count": 511
     }
   ],
   "sectors": [
@@ -237,7 +237,7 @@
     },
     {
       "name": "Not Found",
-      "count": 11767
+      "count": 11768
     },
     {
       "name": "Hospitality",
@@ -482,6 +482,10 @@
       "count": 8
     },
     {
+      "name": "RU",
+      "count": 8
+    },
+    {
       "name": "CR",
       "count": 8
     },
@@ -495,10 +499,6 @@
     },
     {
       "name": "BD",
-      "count": 7
-    },
-    {
-      "name": "RU",
       "count": 7
     },
     {
@@ -1111,8 +1111,8 @@
     },
     {
       "name": "IN",
-      "percent": 38.544474393531,
-      "total_victims": 371,
+      "percent": 38.44086021505376,
+      "total_victims": 372,
       "stealer_victims": 143
     },
     {
@@ -1543,8 +1543,8 @@
     },
     {
       "name": "CN",
-      "percent": 17.543859649122805,
-      "total_victims": 114,
+      "percent": 17.24137931034483,
+      "total_victims": 116,
       "stealer_victims": 20
     },
     {
@@ -1591,9 +1591,9 @@
     },
     {
       "name": "RU",
-      "percent": 11.11111111111111,
-      "total_victims": 63,
-      "stealer_victims": 7
+      "percent": 11.594202898550725,
+      "total_victims": 69,
+      "stealer_victims": 8
     },
     {
       "name": "Unknown",
@@ -2648,6 +2648,12 @@
       "stealer_victims": 2
     },
     {
+      "group": "Vantacore",
+      "percent": 14.285714285714285,
+      "total_victims": 7,
+      "stealer_victims": 1
+    },
+    {
       "group": "Whitearmor",
       "percent": 12.195121951219512,
       "total_victims": 41,
@@ -2984,5 +2990,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-26T21:39:39.954538Z"
+  "last_update": "2026-12-27T01:17:50.878622Z"
 }
