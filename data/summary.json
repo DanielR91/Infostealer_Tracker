@@ -1523,14 +1523,14 @@
     },
     {
       "name": "GB",
-      "percent": 19.901112484548825,
-      "total_victims": 809,
+      "percent": 19.876543209876544,
+      "total_victims": 810,
       "stealer_victims": 161
     },
     {
       "name": "US",
-      "percent": 19.778913586116726,
-      "total_victims": 8413,
+      "percent": 19.776562871404803,
+      "total_victims": 8414,
       "stealer_victims": 1664
     },
     {
@@ -2497,8 +2497,8 @@
     },
     {
       "group": "rhysida",
-      "percent": 20.642201834862387,
-      "total_victims": 218,
+      "percent": 20.54794520547945,
+      "total_victims": 219,
       "stealer_victims": 45
     },
     {
@@ -2586,12 +2586,6 @@
       "stealer_victims": 3
     },
     {
-      "group": "bravox",
-      "percent": 16.666666666666664,
-      "total_victims": 42,
-      "stealer_victims": 7
-    },
-    {
       "group": "Doommageddon",
       "percent": 16.666666666666664,
       "total_victims": 24,
@@ -2614,6 +2608,12 @@
       "percent": 16.666666666666664,
       "total_victims": 12,
       "stealer_victims": 2
+    },
+    {
+      "group": "bravox",
+      "percent": 16.27906976744186,
+      "total_victims": 43,
+      "stealer_victims": 7
     },
     {
       "group": "iah6477",
@@ -3030,5 +3030,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-27T15:58:09.244322Z"
+  "last_update": "2026-12-27T20:32:26.087020Z"
 }
