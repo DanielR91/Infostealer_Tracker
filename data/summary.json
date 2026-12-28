@@ -1,9 +1,9 @@
 {
   "totals": {
-    "domains_tracked": 4703,
-    "employees_exposed": 299130,
-    "users_exposed": 39810198,
-    "thirdparties_exposed": 201033,
+    "domains_tracked": 4705,
+    "employees_exposed": 299133,
+    "users_exposed": 39810317,
+    "thirdparties_exposed": 201087,
     "stealer_families_count": 21
   },
   "families": [
@@ -187,7 +187,7 @@
     },
     {
       "month": "2026-12",
-      "count": 533
+      "count": 535
     }
   ],
   "sectors": [
@@ -201,7 +201,7 @@
     },
     {
       "name": "Education",
-      "count": 76451
+      "count": 76463
     },
     {
       "name": "Professional Services",
@@ -229,7 +229,7 @@
     },
     {
       "name": "Transportation",
-      "count": 14322
+      "count": 14367
     },
     {
       "name": "Manufacturing",
@@ -255,11 +255,11 @@
   "countries": [
     {
       "name": "US",
-      "count": 1664
+      "count": 1665
     },
     {
       "name": "BR",
-      "count": 199
+      "count": 200
     },
     {
       "name": "DE",
@@ -989,9 +989,9 @@
     },
     {
       "name": "BR",
-      "percent": 47.60765550239234,
-      "total_victims": 418,
-      "stealer_victims": 199
+      "percent": 47.7326968973747,
+      "total_victims": 419,
+      "stealer_victims": 200
     },
     {
       "name": "CY",
@@ -1181,8 +1181,8 @@
     },
     {
       "name": "FR",
-      "percent": 33.82045929018789,
-      "total_victims": 479,
+      "percent": 33.75,
+      "total_victims": 480,
       "stealer_victims": 162
     },
     {
@@ -1451,8 +1451,8 @@
     },
     {
       "name": "CH",
-      "percent": 22.897196261682243,
-      "total_victims": 214,
+      "percent": 22.790697674418606,
+      "total_victims": 215,
       "stealer_victims": 49
     },
     {
@@ -1523,26 +1523,26 @@
     },
     {
       "name": "GB",
-      "percent": 19.876543209876544,
-      "total_victims": 810,
+      "percent": 19.852034525277436,
+      "total_victims": 811,
       "stealer_victims": 161
     },
     {
       "name": "US",
-      "percent": 19.776562871404803,
-      "total_victims": 8414,
-      "stealer_victims": 1664
+      "percent": 19.76730381099371,
+      "total_victims": 8423,
+      "stealer_victims": 1665
     },
     {
       "name": "IT",
-      "percent": 19.35483870967742,
-      "total_victims": 496,
+      "percent": 19.3158953722334,
+      "total_victims": 497,
       "stealer_victims": 96
     },
     {
       "name": "CA",
-      "percent": 18.48523748395379,
-      "total_victims": 779,
+      "percent": 18.437900128040972,
+      "total_victims": 781,
       "stealer_victims": 144
     },
     {
@@ -2497,9 +2497,9 @@
     },
     {
       "group": "rhysida",
-      "percent": 20.54794520547945,
+      "percent": 21.00456621004566,
       "total_victims": 219,
-      "stealer_victims": 45
+      "stealer_victims": 46
     },
     {
       "group": "pear",
@@ -2820,6 +2820,12 @@
       "stealer_victims": 12
     },
     {
+      "group": "Wasp",
+      "percent": 6.25,
+      "total_victims": 16,
+      "stealer_victims": 1
+    },
+    {
       "group": "Gorgona",
       "percent": 6.25,
       "total_victims": 16,
@@ -3030,5 +3036,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-27T20:32:26.087020Z"
+  "last_update": "2026-12-28T00:48:57.793023Z"
 }
