@@ -1408,12 +1408,6 @@
       "stealer_victims": 4
     },
     {
-      "name": "KR",
-      "percent": 25.0,
-      "total_victims": 156,
-      "stealer_victims": 39
-    },
-    {
       "name": "HU",
       "percent": 25.0,
       "total_victims": 24,
@@ -1430,6 +1424,12 @@
       "percent": 25.0,
       "total_victims": 8,
       "stealer_victims": 2
+    },
+    {
+      "name": "KR",
+      "percent": 24.840764331210192,
+      "total_victims": 157,
+      "stealer_victims": 39
     },
     {
       "name": "SE",
@@ -1529,8 +1529,8 @@
     },
     {
       "name": "US",
-      "percent": 19.76730381099371,
-      "total_victims": 8423,
+      "percent": 19.750889679715304,
+      "total_victims": 8430,
       "stealer_victims": 1665
     },
     {
@@ -2341,8 +2341,8 @@
     },
     {
       "group": "incransom",
-      "percent": 25.695216907675196,
-      "total_victims": 899,
+      "percent": 25.666666666666664,
+      "total_victims": 900,
       "stealer_victims": 231
     },
     {
@@ -2772,16 +2772,16 @@
       "stealer_victims": 2
     },
     {
-      "group": "N0n",
-      "percent": 8.0,
-      "total_victims": 450,
-      "stealer_victims": 36
-    },
-    {
       "group": "ven0m",
       "percent": 8.0,
       "total_victims": 25,
       "stealer_victims": 2
+    },
+    {
+      "group": "N0n",
+      "percent": 7.87746170678337,
+      "total_victims": 457,
+      "stealer_victims": 36
     },
     {
       "group": "PixelLeaks",
@@ -3036,5 +3036,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-28T00:48:57.793023Z"
+  "last_update": "2026-12-28T07:53:51.819227Z"
 }
