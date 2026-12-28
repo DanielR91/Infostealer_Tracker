@@ -4491,138 +4491,6 @@
     "victims_hidden": false,
     "url": "https://www.ransomware.live/group/dragonforce"
   },
-  "N0n": {
-    "group": "N0n",
-    "description": null,
-    "added_date": "2026-09-18",
-    "victims": 428,
-    "firstseen": "2026-09-13T00:00:00+00:00",
-    "lastseen": "2026-12-17T15:56:07.333346+00:00",
-    "ttps": [
-      {
-        "tactic_name": "Initial Access",
-        "tactic_id": "TA0001",
-        "techniques": [
-          {
-            "technique_name": "Valid Accounts",
-            "technique_id": "T1078",
-            "technique_details": ""
-          }
-        ]
-      },
-      {
-        "tactic_name": "Execution",
-        "tactic_id": "TA0002",
-        "techniques": [
-          {
-            "technique_name": "Command and Scripting Interpreter",
-            "technique_id": "T1059",
-            "technique_details": ""
-          }
-        ]
-      },
-      {
-        "tactic_name": "Persistence",
-        "tactic_id": "TA0003",
-        "techniques": [
-          {
-            "technique_name": "Valid Accounts",
-            "technique_id": "T1078",
-            "technique_details": ""
-          },
-          {
-            "technique_name": "Boot or Logon Autostart Execution",
-            "technique_id": "T1547",
-            "technique_details": ""
-          }
-        ]
-      },
-      {
-        "tactic_name": "Stealth",
-        "tactic_id": "TA0005",
-        "techniques": [
-          {
-            "technique_name": "Obfuscated Files or Information",
-            "technique_id": "T1027",
-            "technique_details": ""
-          }
-        ]
-      },
-      {
-        "tactic_name": "Lateral Movement",
-        "tactic_id": "TA0008",
-        "techniques": [
-          {
-            "technique_name": "Remote Services: Remote Desktop Protocol",
-            "technique_id": "T1021.001",
-            "technique_details": ""
-          }
-        ]
-      },
-      {
-        "tactic_name": "Collection",
-        "tactic_id": "TA0009",
-        "techniques": [
-          {
-            "technique_name": "Data Staged",
-            "technique_id": "T1074",
-            "technique_details": ""
-          }
-        ]
-      },
-      {
-        "tactic_name": "Impact",
-        "tactic_id": "TA0040",
-        "techniques": [
-          {
-            "technique_name": "Data Encrypted for Impact",
-            "technique_id": "T1486",
-            "technique_details": ""
-          },
-          {
-            "technique_name": "Service Stop",
-            "technique_id": "T1489",
-            "technique_details": ""
-          },
-          {
-            "technique_name": "Inhibit System Recovery",
-            "technique_id": "T1490",
-            "technique_details": ""
-          }
-        ]
-      },
-      {
-        "tactic_name": "Defense Impairment",
-        "tactic_id": "TA0112",
-        "techniques": [
-          {
-            "technique_name": "Disable or Modify Tools",
-            "technique_id": "T1685",
-            "technique_details": ""
-          }
-        ]
-      }
-    ],
-    "vulnerabilities": [],
-    "tools": {},
-    "locations": [
-      {
-        "fqdn": "nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
-        "title": "n0n",
-        "slug": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
-        "type": "DLS",
-        "available": true,
-        "captcha": false,
-        "seized": false
-      }
-    ],
-    "has_negotiations": false,
-    "negotiation_count": 0,
-    "has_ransomnote": false,
-    "ransomnotes_count": 0,
-    "victims_hidden": false,
-    "url": "https://www.ransomware.live/group/n0n"
-  },
   "lockbit5": {
     "group": "lockbit5",
     "description": "LockBit 5.0 (\"ChuongDong\") emerged in September 2025 as the group's resurgence following the February 2024 law enforcement takedown, introducing cross-platform payloads targeting Windows, Linux, and VMware ESXi with enhanced evasion capabilities and continuing the RaaS affiliate model of its predecessors.",
@@ -4848,6 +4716,138 @@
     "ransomnotes_count": 0,
     "victims_hidden": false,
     "url": "https://www.ransomware.live/group/lockbit5"
+  },
+  "N0n": {
+    "group": "N0n",
+    "description": null,
+    "added_date": "2026-09-18",
+    "victims": 428,
+    "firstseen": "2026-09-13T00:00:00+00:00",
+    "lastseen": "2026-12-17T15:56:07.333346+00:00",
+    "ttps": [
+      {
+        "tactic_name": "Initial Access",
+        "tactic_id": "TA0001",
+        "techniques": [
+          {
+            "technique_name": "Valid Accounts",
+            "technique_id": "T1078",
+            "technique_details": ""
+          }
+        ]
+      },
+      {
+        "tactic_name": "Execution",
+        "tactic_id": "TA0002",
+        "techniques": [
+          {
+            "technique_name": "Command and Scripting Interpreter",
+            "technique_id": "T1059",
+            "technique_details": ""
+          }
+        ]
+      },
+      {
+        "tactic_name": "Persistence",
+        "tactic_id": "TA0003",
+        "techniques": [
+          {
+            "technique_name": "Valid Accounts",
+            "technique_id": "T1078",
+            "technique_details": ""
+          },
+          {
+            "technique_name": "Boot or Logon Autostart Execution",
+            "technique_id": "T1547",
+            "technique_details": ""
+          }
+        ]
+      },
+      {
+        "tactic_name": "Stealth",
+        "tactic_id": "TA0005",
+        "techniques": [
+          {
+            "technique_name": "Obfuscated Files or Information",
+            "technique_id": "T1027",
+            "technique_details": ""
+          }
+        ]
+      },
+      {
+        "tactic_name": "Lateral Movement",
+        "tactic_id": "TA0008",
+        "techniques": [
+          {
+            "technique_name": "Remote Services: Remote Desktop Protocol",
+            "technique_id": "T1021.001",
+            "technique_details": ""
+          }
+        ]
+      },
+      {
+        "tactic_name": "Collection",
+        "tactic_id": "TA0009",
+        "techniques": [
+          {
+            "technique_name": "Data Staged",
+            "technique_id": "T1074",
+            "technique_details": ""
+          }
+        ]
+      },
+      {
+        "tactic_name": "Impact",
+        "tactic_id": "TA0040",
+        "techniques": [
+          {
+            "technique_name": "Data Encrypted for Impact",
+            "technique_id": "T1486",
+            "technique_details": ""
+          },
+          {
+            "technique_name": "Service Stop",
+            "technique_id": "T1489",
+            "technique_details": ""
+          },
+          {
+            "technique_name": "Inhibit System Recovery",
+            "technique_id": "T1490",
+            "technique_details": ""
+          }
+        ]
+      },
+      {
+        "tactic_name": "Defense Impairment",
+        "tactic_id": "TA0112",
+        "techniques": [
+          {
+            "technique_name": "Disable or Modify Tools",
+            "technique_id": "T1685",
+            "technique_details": ""
+          }
+        ]
+      }
+    ],
+    "vulnerabilities": [],
+    "tools": {},
+    "locations": [
+      {
+        "fqdn": "nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
+        "title": "n0n",
+        "slug": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
+        "type": "DLS",
+        "available": true,
+        "captcha": false,
+        "seized": false
+      }
+    ],
+    "has_negotiations": false,
+    "negotiation_count": 0,
+    "has_ransomnote": false,
+    "ransomnotes_count": 0,
+    "victims_hidden": false,
+    "url": "https://www.ransomware.live/group/n0n"
   },
   "nightspire": {
     "group": "nightspire",
