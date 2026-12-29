@@ -1,5 +1,24 @@
 [
   {
+    "company": "CASS INFORMATION SYSTEMS INC",
+    "stockticker": "CASS",
+    "form": "8-K",
+    "file_date": "2026-12-28",
+    "cik": "0000708781",
+    "adsh": "0000708781-26-000040",
+    "link": "https://www.sec.gov/Archives/edgar/data/0000708781/000070878126000040/0000708781-26-000040-index.htm",
+    "display_name": "CASS INFORMATION SYSTEMS INC  (CASS)  (CIK 0000708781)",
+    "item105": false,
+    "item801": true,
+    "domain": "cassinfo.com",
+    "domain_source": "clearbit",
+    "matched_terms": [
+      "cybersecurity incident",
+      "ransomware"
+    ],
+    "score": 3
+  },
+  {
     "company": "Voya Financial, Inc.",
     "stockticker": "VOYA, VOYA-PB",
     "form": "8-K",
