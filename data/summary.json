@@ -1433,8 +1433,8 @@
     },
     {
       "name": "JP",
-      "percent": 23.643410852713178,
-      "total_victims": 258,
+      "percent": 23.552123552123554,
+      "total_victims": 259,
       "stealer_victims": 61
     },
     {
@@ -1523,8 +1523,8 @@
     },
     {
       "name": "US",
-      "percent": 19.734029921633816,
-      "total_victims": 8422,
+      "percent": 19.72232111071556,
+      "total_victims": 8427,
       "stealer_victims": 1662
     },
     {
@@ -1607,8 +1607,8 @@
     },
     {
       "name": "Unknown",
-      "percent": 8.679245283018867,
-      "total_victims": 1325,
+      "percent": 8.672699849170437,
+      "total_victims": 1326,
       "stealer_victims": 115
     },
     {
@@ -1842,12 +1842,6 @@
       "stealer_victims": 60
     },
     {
-      "group": "Climax Inc",
-      "percent": 57.692307692307686,
-      "total_victims": 26,
-      "stealer_victims": 15
-    },
-    {
       "group": "kazu",
       "percent": 57.14285714285714,
       "total_victims": 21,
@@ -1876,6 +1870,12 @@
       "percent": 55.55555555555556,
       "total_victims": 9,
       "stealer_victims": 5
+    },
+    {
+      "group": "Climax Inc",
+      "percent": 55.55555555555556,
+      "total_victims": 27,
+      "stealer_victims": 15
     },
     {
       "group": "Kotik",
@@ -2532,12 +2532,6 @@
       "stealer_victims": 1
     },
     {
-      "group": "Sub-Rosa",
-      "percent": 20.0,
-      "total_victims": 5,
-      "stealer_victims": 1
-    },
-    {
       "group": "lynx",
       "percent": 19.1358024691358,
       "total_victims": 324,
@@ -2587,6 +2581,12 @@
     },
     {
       "group": "Syntax",
+      "percent": 16.666666666666664,
+      "total_victims": 6,
+      "stealer_victims": 1
+    },
+    {
+      "group": "Sub-Rosa",
       "percent": 16.666666666666664,
       "total_victims": 6,
       "stealer_victims": 1
@@ -2731,8 +2731,8 @@
     },
     {
       "group": "N0n",
-      "percent": 9.090909090909092,
-      "total_victims": 440,
+      "percent": 8.98876404494382,
+      "total_victims": 445,
       "stealer_victims": 40
     },
     {
@@ -3036,5 +3036,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-30T00:17:58.219416Z"
+  "last_update": "2026-12-30T07:45:24.589022Z"
 }
