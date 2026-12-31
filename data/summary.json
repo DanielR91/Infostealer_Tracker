@@ -1,9 +1,9 @@
 {
   "totals": {
-    "domains_tracked": 4704,
+    "domains_tracked": 4706,
     "employees_exposed": 288134,
-    "users_exposed": 40060679,
-    "thirdparties_exposed": 202020,
+    "users_exposed": 40060686,
+    "thirdparties_exposed": 202021,
     "stealer_families_count": 21
   },
   "families": [
@@ -187,7 +187,7 @@
     },
     {
       "month": "2026-12",
-      "count": 570
+      "count": 572
     }
   ],
   "sectors": [
@@ -217,7 +217,7 @@
     },
     {
       "name": "Retail & E-Commerce",
-      "count": 19567
+      "count": 19568
     },
     {
       "name": "Healthcare",
@@ -259,7 +259,7 @@
     },
     {
       "name": "BR",
-      "count": 199
+      "count": 200
     },
     {
       "name": "DE",
@@ -303,7 +303,7 @@
     },
     {
       "name": "AU",
-      "count": 72
+      "count": 73
     },
     {
       "name": "TH",
@@ -993,9 +993,9 @@
     },
     {
       "name": "BR",
-      "percent": 47.721822541966425,
-      "total_victims": 417,
-      "stealer_victims": 199
+      "percent": 47.84688995215311,
+      "total_victims": 418,
+      "stealer_victims": 200
     },
     {
       "name": "CY",
@@ -1497,9 +1497,9 @@
     },
     {
       "name": "AU",
-      "percent": 21.75226586102719,
-      "total_victims": 331,
-      "stealer_victims": 72
+      "percent": 21.987951807228914,
+      "total_victims": 332,
+      "stealer_victims": 73
     },
     {
       "name": "IL",
@@ -1617,8 +1617,8 @@
     },
     {
       "name": "Unknown",
-      "percent": 8.702175543885971,
-      "total_victims": 1333,
+      "percent": 8.708708708708707,
+      "total_victims": 1332,
       "stealer_victims": 116
     },
     {
@@ -1738,6 +1738,12 @@
       "stealer_victims": 6
     },
     {
+      "group": "Kodot",
+      "percent": 75.0,
+      "total_victims": 4,
+      "stealer_victims": 3
+    },
+    {
       "group": "orion",
       "percent": 71.42857142857143,
       "total_victims": 14,
@@ -1787,12 +1793,6 @@
     },
     {
       "group": "Ethics",
-      "percent": 66.66666666666666,
-      "total_victims": 3,
-      "stealer_victims": 2
-    },
-    {
-      "group": "Kodot",
       "percent": 66.66666666666666,
       "total_victims": 3,
       "stealer_victims": 2
@@ -1984,16 +1984,16 @@
       "stealer_victims": 26
     },
     {
+      "group": "m3rx",
+      "percent": 42.68292682926829,
+      "total_victims": 82,
+      "stealer_victims": 35
+    },
+    {
       "group": "settra",
       "percent": 42.14876033057851,
       "total_victims": 121,
       "stealer_victims": 51
-    },
-    {
-      "group": "m3rx",
-      "percent": 41.9753086419753,
-      "total_victims": 81,
-      "stealer_victims": 34
     },
     {
       "group": "unsafe",
@@ -2410,6 +2410,12 @@
       "stealer_victims": 2
     },
     {
+      "group": "Sub-Rosa",
+      "percent": 25.0,
+      "total_victims": 4,
+      "stealer_victims": 1
+    },
+    {
       "group": "akira",
       "percent": 24.491456468673718,
       "total_victims": 1229,
@@ -2602,12 +2608,6 @@
       "stealer_victims": 1
     },
     {
-      "group": "Sub-Rosa",
-      "percent": 16.666666666666664,
-      "total_victims": 6,
-      "stealer_victims": 1
-    },
-    {
       "group": "Tempest",
       "percent": 16.666666666666664,
       "total_victims": 12,
@@ -2776,12 +2776,6 @@
       "stealer_victims": 1
     },
     {
-      "group": "Spirals",
-      "percent": 8.333333333333332,
-      "total_victims": 12,
-      "stealer_victims": 1
-    },
-    {
       "group": "Orova",
       "percent": 8.13953488372093,
       "total_victims": 86,
@@ -2816,6 +2810,12 @@
       "percent": 7.8431372549019605,
       "total_victims": 51,
       "stealer_victims": 4
+    },
+    {
+      "group": "Spirals",
+      "percent": 7.6923076923076925,
+      "total_victims": 13,
+      "stealer_victims": 1
     },
     {
       "group": "SilentVault",
@@ -3052,5 +3052,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-31T10:27:24.077306Z"
+  "last_update": "2026-12-31T18:32:27.196938Z"
 }
