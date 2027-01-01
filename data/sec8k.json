@@ -1,5 +1,23 @@
 [
   {
+    "company": "BRC Group Holdings, Inc.",
+    "stockticker": "RILY, RILYG, RILYL, RILYP, RILYT, RILYZ",
+    "form": "8-K",
+    "file_date": "2026-12-31",
+    "cik": "0001464790",
+    "adsh": "0001213900-26-134627",
+    "link": "https://www.sec.gov/Archives/edgar/data/0001464790/000121390026134627/0001213900-26-134627-index.htm",
+    "display_name": "BRC Group Holdings, Inc.  (RILY, RILYG, RILYL, RILYP, RILYT, RILYZ)  (CIK 0001464790)",
+    "item105": false,
+    "item801": true,
+    "domain": "brcgh.com",
+    "domain_source": "filing",
+    "matched_terms": [
+      "ransomware"
+    ],
+    "score": 2
+  },
+  {
     "company": "Alphabet Inc.",
     "stockticker": "GOOG, GOOGL, GOOGM, GOOGN",
     "form": "8-K",
