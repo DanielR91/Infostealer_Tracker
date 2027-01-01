@@ -1532,16 +1532,16 @@
       "stealer_victims": 1
     },
     {
-      "name": "US",
-      "percent": 19.760550023707918,
-      "total_victims": 8436,
-      "stealer_victims": 1667
-    },
-    {
       "name": "IT",
       "percent": 19.760479041916167,
       "total_victims": 501,
       "stealer_victims": 99
+    },
+    {
+      "name": "US",
+      "percent": 19.758207893801114,
+      "total_victims": 8437,
+      "stealer_victims": 1667
     },
     {
       "name": "CA",
@@ -2626,12 +2626,6 @@
       "stealer_victims": 7
     },
     {
-      "group": "iah6477",
-      "percent": 16.129032258064516,
-      "total_victims": 31,
-      "stealer_victims": 5
-    },
-    {
       "group": "blacknevas",
       "percent": 16.0,
       "total_victims": 50,
@@ -2642,6 +2636,12 @@
       "percent": 15.74468085106383,
       "total_victims": 235,
       "stealer_victims": 37
+    },
+    {
+      "group": "iah6477",
+      "percent": 15.625,
+      "total_victims": 32,
+      "stealer_victims": 5
     },
     {
       "group": "Shard",
@@ -3052,5 +3052,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2026-12-31T18:32:27.196938Z"
+  "last_update": "2027-01-01T00:10:15.323162Z"
 }
