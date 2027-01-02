@@ -1,23 +1,23 @@
 {
   "totals": {
-    "domains_tracked": 4754,
-    "employees_exposed": 289870,
-    "users_exposed": 40198492,
-    "thirdparties_exposed": 205339,
+    "domains_tracked": 4755,
+    "employees_exposed": 289873,
+    "users_exposed": 40198500,
+    "thirdparties_exposed": 205347,
     "stealer_families_count": 21
   },
   "families": [
     {
       "name": "RedLine",
-      "count": 2247403
+      "count": 2247405
     },
     {
       "name": "Generic Stealer",
-      "count": 1229177
+      "count": 1229182
     },
     {
       "name": "Lumma",
-      "count": 1125784
+      "count": 1125787
     },
     {
       "name": "Raccoon",
@@ -191,7 +191,7 @@
     },
     {
       "month": "2027-01",
-      "count": 26
+      "count": 27
     }
   ],
   "sectors": [
@@ -229,7 +229,7 @@
     },
     {
       "name": "Transportation",
-      "count": 16147
+      "count": 16158
     },
     {
       "name": "Agriculture and Food Production",
@@ -259,7 +259,7 @@
   "countries": [
     {
       "name": "US",
-      "count": 1687
+      "count": 1688
     },
     {
       "name": "BR",
@@ -1549,9 +1549,9 @@
     },
     {
       "name": "US",
-      "percent": 19.879802026867782,
-      "total_victims": 8486,
-      "stealer_victims": 1687
+      "percent": 19.884556484862763,
+      "total_victims": 8489,
+      "stealer_victims": 1688
     },
     {
       "name": "CN",
@@ -1609,8 +1609,8 @@
     },
     {
       "name": "RU",
-      "percent": 12.5,
-      "total_victims": 72,
+      "percent": 12.32876712328767,
+      "total_victims": 73,
       "stealer_victims": 9
     },
     {
@@ -1621,8 +1621,8 @@
     },
     {
       "name": "Unknown",
-      "percent": 8.531157270029674,
-      "total_victims": 1348,
+      "percent": 8.524833209785026,
+      "total_victims": 1349,
       "stealer_victims": 115
     },
     {
@@ -2234,12 +2234,6 @@
       "stealer_victims": 8
     },
     {
-      "group": "Panzer",
-      "percent": 33.33333333333333,
-      "total_victims": 54,
-      "stealer_victims": 18
-    },
-    {
       "group": "BlackLocks",
       "percent": 33.33333333333333,
       "total_victims": 3,
@@ -2262,6 +2256,12 @@
       "percent": 33.33333333333333,
       "total_victims": 18,
       "stealer_victims": 6
+    },
+    {
+      "group": "Panzer",
+      "percent": 32.72727272727273,
+      "total_victims": 55,
+      "stealer_victims": 18
     },
     {
       "group": "SoulGroup",
@@ -2463,8 +2463,8 @@
     },
     {
       "group": "anubis",
-      "percent": 23.846153846153847,
-      "total_victims": 130,
+      "percent": 23.66412213740458,
+      "total_victims": 131,
       "stealer_victims": 31
     },
     {
@@ -2606,6 +2606,12 @@
       "stealer_victims": 5
     },
     {
+      "group": "Majinahanashi",
+      "percent": 17.073170731707318,
+      "total_victims": 41,
+      "stealer_victims": 7
+    },
+    {
       "group": "brotherhood",
       "percent": 16.666666666666664,
       "total_victims": 18,
@@ -2622,12 +2628,6 @@
       "percent": 16.666666666666664,
       "total_victims": 6,
       "stealer_victims": 1
-    },
-    {
-      "group": "Shiba",
-      "percent": 16.666666666666664,
-      "total_victims": 12,
-      "stealer_victims": 2
     },
     {
       "group": "Syntax",
@@ -2678,6 +2678,12 @@
       "stealer_victims": 5
     },
     {
+      "group": "Shiba",
+      "percent": 15.384615384615385,
+      "total_victims": 13,
+      "stealer_victims": 2
+    },
+    {
       "group": "Shard",
       "percent": 15.384615384615385,
       "total_victims": 13,
@@ -2700,12 +2706,6 @@
       "percent": 15.0,
       "total_victims": 20,
       "stealer_victims": 3
-    },
-    {
-      "group": "Majinahanashi",
-      "percent": 15.0,
-      "total_victims": 40,
-      "stealer_victims": 6
     },
     {
       "group": "AiLock",
@@ -2733,8 +2733,8 @@
     },
     {
       "group": "Redpipe",
-      "percent": 14.285714285714285,
-      "total_victims": 14,
+      "percent": 13.333333333333334,
+      "total_victims": 15,
       "stealer_victims": 2
     },
     {
@@ -3086,5 +3086,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2027-01-02T11:13:54.473990Z"
+  "last_update": "2027-01-02T18:04:11.214101Z"
 }
