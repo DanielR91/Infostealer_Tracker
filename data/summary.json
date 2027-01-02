@@ -1,9 +1,9 @@
 {
   "totals": {
-    "domains_tracked": 4751,
-    "employees_exposed": 289854,
-    "users_exposed": 40197830,
-    "thirdparties_exposed": 205259,
+    "domains_tracked": 4752,
+    "employees_exposed": 289855,
+    "users_exposed": 40197835,
+    "thirdparties_exposed": 205279,
     "stealer_families_count": 21
   },
   "families": [
@@ -191,7 +191,7 @@
     },
     {
       "month": "2027-01",
-      "count": 23
+      "count": 24
     }
   ],
   "sectors": [
@@ -245,7 +245,7 @@
     },
     {
       "name": "Hospitality",
-      "count": 3321
+      "count": 3342
     },
     {
       "name": "Other",
@@ -634,6 +634,10 @@
       "count": 2
     },
     {
+      "name": "MC",
+      "count": 2
+    },
+    {
       "name": "UA",
       "count": 2
     },
@@ -723,10 +727,6 @@
     },
     {
       "name": "KI",
-      "count": 1
-    },
-    {
-      "name": "MC",
       "count": 1
     },
     {
@@ -976,6 +976,12 @@
       "percent": 50.0,
       "total_victims": 12,
       "stealer_victims": 6
+    },
+    {
+      "name": "MC",
+      "percent": 50.0,
+      "total_victims": 4,
+      "stealer_victims": 2
     },
     {
       "name": "BW",
@@ -1422,12 +1428,6 @@
       "stealer_victims": 3
     },
     {
-      "name": "MC",
-      "percent": 25.0,
-      "total_victims": 4,
-      "stealer_victims": 1
-    },
-    {
       "name": "MU",
       "percent": 25.0,
       "total_victims": 8,
@@ -1531,8 +1531,8 @@
     },
     {
       "name": "GB",
-      "percent": 20.200752823086574,
-      "total_victims": 797,
+      "percent": 20.175438596491226,
+      "total_victims": 798,
       "stealer_victims": 161
     },
     {
@@ -1549,8 +1549,8 @@
     },
     {
       "name": "US",
-      "percent": 19.877315087884863,
-      "total_victims": 8477,
+      "percent": 19.872626488972756,
+      "total_victims": 8479,
       "stealer_victims": 1685
     },
     {
@@ -1682,6 +1682,12 @@
       "stealer_victims": 30
     },
     {
+      "group": "h4x0r LAaB",
+      "percent": 91.66666666666666,
+      "total_victims": 12,
+      "stealer_victims": 11
+    },
+    {
       "group": "xpl0itrs",
       "percent": 87.5,
       "total_victims": 8,
@@ -1716,12 +1722,6 @@
       "percent": 83.33333333333334,
       "total_victims": 6,
       "stealer_victims": 5
-    },
-    {
-      "group": "h4x0r LAaB",
-      "percent": 83.33333333333334,
-      "total_victims": 12,
-      "stealer_victims": 10
     },
     {
       "group": "Scarlettgroup",
@@ -1791,6 +1791,12 @@
     },
     {
       "group": "Ethics",
+      "percent": 66.66666666666666,
+      "total_victims": 3,
+      "stealer_victims": 2
+    },
+    {
+      "group": "CuckLeaks",
       "percent": 66.66666666666666,
       "total_victims": 3,
       "stealer_victims": 2
@@ -1994,12 +2000,6 @@
       "stealer_victims": 26
     },
     {
-      "group": "Paradox",
-      "percent": 42.857142857142854,
-      "total_victims": 7,
-      "stealer_victims": 3
-    },
-    {
       "group": "m3rx",
       "percent": 42.68292682926829,
       "total_victims": 82,
@@ -2109,6 +2109,12 @@
     },
     {
       "group": "Handsome Boy Hacking Club",
+      "percent": 37.5,
+      "total_victims": 8,
+      "stealer_victims": 3
+    },
+    {
+      "group": "Paradox",
       "percent": 37.5,
       "total_victims": 8,
       "stealer_victims": 3
@@ -2444,12 +2450,6 @@
       "stealer_victims": 301
     },
     {
-      "group": "Whitearmor",
-      "percent": 24.444444444444443,
-      "total_victims": 45,
-      "stealer_victims": 11
-    },
-    {
       "group": "CRPxO",
       "percent": 24.324324324324326,
       "total_victims": 37,
@@ -2460,6 +2460,12 @@
       "percent": 24.137931034482758,
       "total_victims": 116,
       "stealer_victims": 28
+    },
+    {
+      "group": "Whitearmor",
+      "percent": 23.91304347826087,
+      "total_victims": 46,
+      "stealer_victims": 11
     },
     {
       "group": "anubis",
@@ -3080,5 +3086,5 @@
       "stealer_victims": 0
     }
   ],
-  "last_update": "2027-01-01T22:37:40.291645Z"
+  "last_update": "2027-01-02T03:13:40.824302Z"
 }
